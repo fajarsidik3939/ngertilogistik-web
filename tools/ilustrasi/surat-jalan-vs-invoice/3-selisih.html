@@ -1,0 +1,17 @@
+<style>
+.row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.row .card{padding:20px 18px 24px}
+.row .card.mid{border-color:#FFC400;background:#1A2540}
+.big{font:700 38px 'JetBrains Mono';color:#FFC400;margin:10px 0 12px}
+.row .d{font-size:21px;line-height:1.5}
+.row .t{font-size:24px}
+</style>
+<span class="k">Contoh</span>
+<h1>Tagihan <em>tidak cocok</em></h1>
+<p class="sub">Angka fiktif. Harga Rp50.000 per karton.</p>
+<div class="row">
+ <div class="card"><div class="t">Invoice</div><div class="big">Rp5.000.000</div><div class="d">Menagih 100 karton</div></div>
+ <div class="card"><div class="t ok">Diterima baik</div><div class="big">Rp4.900.000</div><div class="d">98 karton baik, 2 rusak ditolak</div></div>
+ <div class="card mid"><div class="t bad">Selisih</div><div class="big">Rp100.000</div><div class="d">Minta koreksi sebelum membayar</div></div>
+</div>
+{{FOOT}}

@@ -78,6 +78,7 @@ Tips singkat:
 | L42 | Slotting Gudang: Kenapa Barang Paling Laris Ditaruh Dekat Pintu? | 2026-11-29 | [L42-slotting-gudang.md](L42-slotting-gudang.md) |
 | L43 | Ongkir Murah Pasti Untung? Hitung Total Biaya Pengiriman | 2026-11-30 | [L43-total-biaya-pengiriman.md](L43-total-biaya-pengiriman.md) |
 | L44 | FTL vs LTL: Perbedaan Truk Penuh dan Muatan Gabungan | 2026-12-01 | [L44-ftl-vs-ltl.md](L44-ftl-vs-ltl.md) |
+| L45 | Surat Jalan vs Invoice: Dokumen Barang dan Dokumen Tagihan | 2026-12-02 | [L45-surat-jalan-vs-invoice.md](L45-surat-jalan-vs-invoice.md) |
 
 Catatan: L01 sampai L20 tayang di tanggal yang sama (2026-11-02). Jangan posting semuanya sekaligus. Jadwalkan satu artikel per hari (atau satu sampai dua per hari) dan hitung urutan H, H+1, dan seterusnya dari hari kamu mulai mempromosikan artikel itu.
 

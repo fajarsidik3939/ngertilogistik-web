@@ -273,6 +273,12 @@
     "artikel": "L37"
   },
   {
+    "istilah": "Faktur Pajak",
+    "alias": [],
+    "arti": "Bukti pungutan pajak yang dibuat oleh Pengusaha Kena Pajak yang menyerahkan Barang Kena Pajak atau Jasa Kena Pajak. Berbeda dengan invoice yang berfungsi sebagai tagihan.",
+    "artikel": "L45"
+  },
+  {
     "istilah": "Fast-moving",
     "alias": [
       "barang cepat bergerak"
@@ -431,6 +437,15 @@
     ],
     "arti": "Aturan dari Kamar Dagang Internasional (ICC) yang membagi biaya, risiko, dan tugas antara penjual dan pembeli dalam pengiriman barang. Versi yang berlaku saat ini adalah Incoterms 2020 dengan 11 aturan.",
     "artikel": "L37"
+  },
+  {
+    "istilah": "Invoice",
+    "alias": [
+      "faktur tagihan",
+      "invois"
+    ],
+    "arti": "Dokumen tagihan dari penjual kepada pembeli yang memuat barang atau jasa, harga, dan total yang harus dibayar, biasanya beserta batas waktu pembayaran.",
+    "artikel": "L45"
   },
   {
     "istilah": "ISPM 15",
@@ -947,6 +962,14 @@
     "alias": [],
     "arti": "Tanda kemasan atau kiriman pernah dibuka atau diubah. Termasuk hal yang diperiksa saat penerimaan barang.",
     "artikel": "L08"
+  },
+  {
+    "istilah": "Three-way match",
+    "alias": [
+      "pencocokan tiga arah"
+    ],
+    "arti": "Pemeriksaan sebelum membayar dengan mencocokkan pesanan pembelian, barang yang diterima, dan invoice. Selisih diselesaikan sebelum pembayaran diajukan.",
+    "artikel": "L45"
   },
   {
     "istilah": "Total biaya pengiriman",

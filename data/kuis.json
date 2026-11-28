@@ -2682,5 +2682,66 @@
         "bahas": "FTL layak dipertimbangkan untuk muatan besar, jadwal ketat, dan barang yang rawan rusak bila sering dipindahkan."
       }
     ]
+  },
+  "L45": {
+    "slug": "surat-jalan-vs-invoice",
+    "judul": "Surat Jalan vs Invoice: Dokumen Barang dan Dokumen Tagihan",
+    "soal": [
+      {
+        "q": "Apa perbedaan pokok surat jalan dan invoice?",
+        "opsi": [
+          "Surat jalan untuk kiriman darat, invoice untuk kiriman laut",
+          "Surat jalan mengurus pengiriman barang, invoice mengurus penagihan pembayaran",
+          "Surat jalan dibuat pembeli, invoice dibuat pengemudi",
+          "Surat jalan berisi tagihan, invoice berisi data kendaraan"
+        ],
+        "jawab": 1,
+        "bahas": "Surat jalan menyertai barang sebagai bukti pengiriman, sedangkan invoice meminta pembayaran."
+      },
+      {
+        "q": "Barang datang kurang dari yang tertulis di surat jalan. Apa yang sebaiknya dilakukan?",
+        "opsi": [
+          "Tanda tangan dulu, lapor lisan minggu depan",
+          "Buang surat jalan lalu minta yang baru tanpa catatan",
+          "Tunggu invoice datang tanpa mencatat apa pun",
+          "Tulis selisihnya di dokumen sebelum tanda tangan"
+        ],
+        "jawab": 3,
+        "bahas": "Catatan tertulis sebelum tanda tangan menjadi dasar untuk meminta koreksi."
+      },
+      {
+        "q": "Menurut PP Nomor 44 Tahun 2022, siapa yang membuat Faktur Pajak?",
+        "opsi": [
+          "Pengusaha Kena Pajak yang menyerahkan Barang Kena Pajak atau Jasa Kena Pajak",
+          "Pengemudi yang mengantar barang",
+          "Setiap petugas gudang penerima",
+          "Pembeli yang belum menerima barang"
+        ],
+        "jawab": 0,
+        "bahas": "Faktur Pajak adalah bukti pungutan pajak yang dibuat Pengusaha Kena Pajak yang melakukan penyerahan."
+      },
+      {
+        "q": "Dalam pencocokan tiga arah pada artikel, apa yang saling dicocokkan sebelum membayar?",
+        "opsi": [
+          "Resi, kemasan, dan nomor kendaraan",
+          "Surat jalan, kartu nama, dan jadwal sopir",
+          "PO, barang yang diterima, dan invoice",
+          "Invoice, rekening, dan alamat gudang"
+        ],
+        "jawab": 2,
+        "bahas": "Pesanan, barang yang diterima, dan tagihan harus cocok. Selisih diselesaikan dulu."
+      },
+      {
+        "q": "Contoh fiktif: invoice menagih 100 karton dengan harga Rp50.000 per karton, tetapi hanya 98 karton diterima baik. Berapa selisih yang perlu dikoreksi?",
+        "opsi": [
+          "Rp50.000",
+          "Rp100.000",
+          "Rp200.000",
+          "Rp4.900.000"
+        ],
+        "jawab": 1,
+        "bahas": "2 karton dikali Rp50.000 sama dengan Rp100.000."
+      }
+    ]
   }
 }

@@ -1,0 +1,19 @@
+<style>
+.row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.row .card{padding:18px 18px 22px}
+.row .card.mid{border-color:#FFC400;background:#1A2540}
+.row .t{font-size:26px}
+.row .d{font-size:21px}
+</style>
+<span class="k">Alur pembayaran tempo</span>
+<h1>Dari pesanan <em>sampai bayar</em></h1>
+<p class="sub">Urutan umum, bisa berbeda sesuai kesepakatan</p>
+<div class="row">
+ <div class="card"><div class="n">01</div><div class="t">PO</div><div class="d">Pembeli memesan barang</div></div>
+ <div class="card"><div class="n">02</div><div class="t">Surat jalan</div><div class="d">Dibuat saat barang akan dikirim</div></div>
+ <div class="card"><div class="n">03</div><div class="t">Terima</div><div class="d">Hitung, catat, lalu tanda tangan</div></div>
+ <div class="card"><div class="n">04</div><div class="t">Invoice</div><div class="d">Penjual menagih sesuai barang diserahkan</div></div>
+ <div class="card mid"><div class="n">05</div><div class="t">Cocokkan</div><div class="d">PO, barang diterima, dan invoice</div></div>
+ <div class="card"><div class="n">06</div><div class="t">Bayar</div><div class="d">Sesuai jatuh tempo</div></div>
+</div>
+{{FOOT}}
