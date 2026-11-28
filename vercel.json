@@ -221,8 +221,8 @@
   },
   {
    "source": "/materi/l42-layout-gudang-barang-laris-dekat-pintu",
-   "destination": "/blog",
-   "permanent": false
+   "destination": "/blog/slotting-gudang",
+   "permanent": true
   },
   {
    "source": "/materi/l43-salah-kaprah-ongkir-murah-pasti-untung",
