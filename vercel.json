@@ -226,8 +226,8 @@
   },
   {
    "source": "/materi/l43-salah-kaprah-ongkir-murah-pasti-untung",
-   "destination": "/blog",
-   "permanent": false
+   "destination": "/blog/total-biaya-pengiriman",
+   "permanent": true
   },
   {
    "source": "/materi/l44-ftl-vs-ltl-truk-penuh-vs-gabungan",
