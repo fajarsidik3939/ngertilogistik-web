@@ -2743,5 +2743,66 @@
         "bahas": "2 karton dikali Rp50.000 sama dengan Rp100.000."
       }
     ]
+  },
+  "L46": {
+    "slug": "jenjang-karier-logistik",
+    "judul": "Jenjang Karier Logistik: dari Staf Gudang sampai Manajer",
+    "soal": [
+      {
+        "q": "Manakah urutan contoh jenjang karier logistik pada artikel?",
+        "opsi": [
+          "Staf atau operator, admin atau leader, supervisor, manajer",
+          "Manajer, staf atau operator, supervisor, admin atau leader",
+          "Supervisor, admin atau leader, manajer, staf atau operator",
+          "Admin atau leader, manajer, staf atau operator, supervisor"
+        ],
+        "jawab": 0,
+        "bahas": "Contoh jalurnya dimulai dari staf atau operator, lalu admin atau leader, supervisor, dan manajer."
+      },
+      {
+        "q": "Apa yang terutama dikelola di level manajer menurut artikel?",
+        "opsi": [
+          "Satu bagian alur seperti mengambil barang",
+          "Pencatatan harian satu orang saja",
+          "Biaya, orang, dan rencana",
+          "Hanya kondisi alat angkut"
+        ],
+        "jawab": 2,
+        "bahas": "Manajer melihat gambaran lebih luas, termasuk anggaran, susunan tim, dan rencana."
+      },
+      {
+        "q": "Bagaimana KKNI mengelompokkan jenjang 1 sampai 3 menurut Perpres Nomor 8 Tahun 2012?",
+        "opsi": [
+          "Jabatan ahli",
+          "Jabatan operator",
+          "Jabatan teknisi atau analis",
+          "Jabatan manajer"
+        ],
+        "jawab": 1,
+        "bahas": "Jenjang 1 sampai 3 untuk jabatan operator, 4 sampai 6 teknisi atau analis, dan 7 sampai 9 ahli."
+      },
+      {
+        "q": "Tiga kegiatan utama yang menjadi fokus peta okupasi logistik dan rantai pasok adalah apa?",
+        "opsi": [
+          "Produksi, promosi, dan penjualan",
+          "Akuntansi, pajak, dan audit",
+          "Desain, pemasaran, dan layanan pelanggan",
+          "Pengadaan, penyimpanan, dan pengiriman"
+        ],
+        "jawab": 3,
+        "bahas": "Siaran pers Maret 2021 menyebut fokus pada pengadaan, penyimpanan, dan pengiriman."
+      },
+      {
+        "q": "Langkah mana yang disarankan saat menyiapkan diri naik level?",
+        "opsi": [
+          "Menunggu masa kerja saja tanpa melatih apa pun",
+          "Mengumpulkan sertifikat sebanyak mungkin tanpa target",
+          "Memilih satu peran target, mencari syaratnya, lalu menulis celah skill",
+          "Menyimpan data rahasia perusahaan sebagai bukti kerja"
+        ],
+        "jawab": 2,
+        "bahas": "Mulai dari target yang jelas, cari syaratnya, catat celahnya, lalu latih dan kumpulkan bukti."
+      }
+    ]
   }
 }

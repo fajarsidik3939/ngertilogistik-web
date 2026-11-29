@@ -471,6 +471,14 @@
     "artikel": "L32"
   },
   {
+    "istilah": "KKNI",
+    "alias": [
+      "Kerangka Kualifikasi Nasional Indonesia"
+    ],
+    "arti": "Kerangka penjenjangan kualifikasi kompetensi nasional yang terdiri atas 9 jenjang dan menghubungkan pendidikan, pelatihan kerja, serta pengalaman kerja.",
+    "artikel": "L46"
+  },
+  {
     "istilah": "KPI gudang",
     "alias": [
       "key performance indicator gudang",
@@ -681,6 +689,14 @@
     "artikel": "L38"
   },
   {
+    "istilah": "Peta okupasi",
+    "alias": [
+      "peta okupasi logistik"
+    ],
+    "arti": "Informasi tentang jabatan pekerjaan di suatu bidang. Di bidang logistik dan rantai pasok, peta ini menjadi rujukan antara lain untuk standar kompetensi, skema sertifikasi, dan kurikulum.",
+    "artikel": "L46"
+  },
+  {
     "istilah": "Phantom inventory",
     "alias": [],
     "arti": "Kondisi ketika barang tercatat ada di sistem tetapi tidak ada di rak. Akibatnya pesanan diterima untuk barang yang tidak ada.",
@@ -864,6 +880,14 @@
     "alias": [],
     "arti": "Berkurangnya barang, misalnya karena dicuri atau rusak. Salah satu kelompok penyebab catatan stok tidak akurat.",
     "artikel": "L14"
+  },
+  {
+    "istilah": "SKKNI",
+    "alias": [
+      "Standar Kompetensi Kerja Nasional Indonesia"
+    ],
+    "arti": "Standar kompetensi kerja tingkat nasional yang disusun dalam unit kompetensi. Untuk bidang logistik, antara lain ditetapkan lewat Kepmenaker Nomor 94 Tahun 2019 dan Nomor 170 Tahun 2020.",
+    "artikel": "L46"
   },
   {
     "istilah": "SKU",
