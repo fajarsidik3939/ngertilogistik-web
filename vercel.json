@@ -231,8 +231,8 @@
   },
   {
    "source": "/materi/l44-ftl-vs-ltl-truk-penuh-vs-gabungan",
-   "destination": "/blog",
-   "permanent": false
+   "destination": "/blog/ftl-vs-ltl",
+   "permanent": true
   },
   {
    "source": "/materi/l45-surat-jalan-vs-invoice",
