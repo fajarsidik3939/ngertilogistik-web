@@ -259,6 +259,14 @@
     "artikel": "L15"
   },
   {
+    "istilah": "Dropship",
+    "alias": [
+      "dropshipping"
+    ],
+    "arti": "Model jualan ketika penjual tidak menyimpan stok. Pesanan diteruskan ke pemasok, lalu pemasok yang mengirim langsung ke pembeli.",
+    "artikel": "L47"
+  },
+  {
     "istilah": "Ekspedisi",
     "alias": [],
     "arti": "Pengiriman surat atau barang, atau perusahaan pengangkutan barang. Fokusnya pengangkutan, sehingga ekspedisi adalah salah satu pelaku di dalam logistik.",
@@ -601,6 +609,15 @@
     ],
     "arti": "Nomor kiriman untuk melacak paket. Nomor ini dipakai kurir untuk menelusuri scan terakhir kalau paket lewat dari estimasi layanan.",
     "artikel": "L18"
+  },
+  {
+    "istilah": "Order fulfillment",
+    "alias": [
+      "fulfillment",
+      "pemenuhan pesanan"
+    ],
+    "arti": "Proses memenuhi pesanan sejak pelanggan memesan sampai produk tiba di tangannya. Bisa dikerjakan sendiri atau diserahkan ke pihak ketiga.",
+    "artikel": "L47"
   },
   {
     "istilah": "OTIF",

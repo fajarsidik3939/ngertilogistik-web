@@ -2804,5 +2804,66 @@
         "bahas": "Mulai dari target yang jelas, cari syaratnya, catat celahnya, lalu latih dan kumpulkan bukti."
       }
     ]
+  },
+  "L47": {
+    "slug": "dropship-vs-fulfillment",
+    "judul": "Dropship vs Fulfillment: Pilih yang Mana untuk Jualan Online?",
+    "soal": [
+      {
+        "q": "Menurut artikel, siapa yang mengemas dan mengirim barang pada model dropship?",
+        "opsi": [
+          "Pemasok",
+          "Penjual di rumahnya sendiri",
+          "Pembeli yang mengambil barang",
+          "Penyedia penyimpanan milik penjual"
+        ],
+        "jawab": 0,
+        "bahas": "Pada dropship, penjual meneruskan pesanan dan pemasok yang mengemas serta mengirim ke pembeli."
+      },
+      {
+        "q": "Pada layanan fulfillment pihak ketiga, siapa pemilik stok yang disimpan di gudang?",
+        "opsi": [
+          "Pihak gudang",
+          "Perusahaan pengangkut",
+          "Penjual yang menitipkan barang",
+          "Pembeli yang belum memesan"
+        ],
+        "jawab": 2,
+        "bahas": "Gudang dan timnya dikelola pihak lain, sedangkan barangnya tetap milik penjual."
+      },
+      {
+        "q": "Manakah yang termasuk kekurangan dropship dalam artikel?",
+        "opsi": [
+          "Semua stok harus dibeli di awal",
+          "Ada biaya penyimpanan bulanan yang ditanggung penjual",
+          "Modal tertahan di barang yang belum laku",
+          "Kemasan sulit diatur oleh penjual"
+        ],
+        "jawab": 3,
+        "bahas": "Pemasok biasanya tidak membiarkan penjual mengatur detail kemasan."
+      },
+      {
+        "q": "Menurut Pasal 13 PP Nomor 80 Tahun 2019 yang dibahas, apa kewajiban Pelaku Usaha dalam perdagangan melalui sistem elektronik?",
+        "opsi": [
+          "Menyimpan stok di gudang sendiri",
+          "Memberikan informasi yang benar, jelas, dan jujur",
+          "Mengirim semua barang dalam satu hari",
+          "Memakai layanan fulfillment pihak ketiga"
+        ],
+        "jawab": 1,
+        "bahas": "Informasi harus benar, jelas, dan jujur, termasuk mengenai kondisi dan jaminan barang."
+      },
+      {
+        "q": "Contoh fiktif: selisih dropship Rp20.000 per pesanan, sedangkan fulfillment Rp30.000 per pesanan dikurangi penyimpanan Rp300.000 per bulan. Pada berapa pesanan hasil keduanya sama?",
+        "opsi": [
+          "10 pesanan",
+          "20 pesanan",
+          "30 pesanan",
+          "100 pesanan"
+        ],
+        "jawab": 2,
+        "bahas": "Pada 30 pesanan, dropship Rp600.000 dan fulfillment Rp900.000 dikurangi Rp300.000, yaitu Rp600.000."
+      }
+    ]
   }
 }
