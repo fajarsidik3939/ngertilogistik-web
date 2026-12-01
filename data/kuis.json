@@ -2865,5 +2865,66 @@
         "bahas": "Pada 30 pesanan, dropship Rp600.000 dan fulfillment Rp900.000 dikurangi Rp300.000, yaitu Rp600.000."
       }
     ]
+  },
+  "L48": {
+    "slug": "k3-gudang",
+    "judul": "K3 Gudang: Jalur Forklift dan Pejalan Kaki yang Aman",
+    "soal": [
+      {
+        "q": "Menurut artikel, langkah pertama yang paling efektif untuk mencegah tabrakan forklift dengan pejalan kaki adalah...",
+        "opsi": [
+          "Membunyikan klakson terus-menerus",
+          "Menghilangkan titik temu lewat pemisahan jalur",
+          "Menambah jumlah pejalan kaki di gudang",
+          "Mewajibkan pejalan kaki berlari melintas"
+        ],
+        "jawab": 1,
+        "bahas": "Prinsip utamanya menghilangkan interaksi pejalan kaki dan kendaraan lewat tata letak, misalnya memisahkan rute."
+      },
+      {
+        "q": "Mengapa forklift berbahaya bagi pejalan kaki?",
+        "opsi": [
+          "Bisa berhenti seketika dan tanpa suara",
+          "Berat, punya titik buta, dan tidak bisa berhenti mendadak",
+          "Selalu melaju sangat cepat",
+          "Hanya dipakai di malam hari"
+        ],
+        "jawab": 1,
+        "bahas": "Forklift berat, sudut pandang operator terbatas, dan didesain berhenti perlahan."
+      },
+      {
+        "q": "Apa yang dimaksud Lisensi K3 menurut Permenaker 8/2020 yang dibahas di artikel?",
+        "opsi": [
+          "Izin usaha gudang",
+          "Kartu tanda kewenangan teknisi, operator, atau juru ikat",
+          "Sertifikat kepemilikan forklift",
+          "Asuransi untuk pejalan kaki"
+        ],
+        "jawab": 1,
+        "bahas": "Lisensi K3 didefinisikan sebagai kartu tanda kewenangan untuk melaksanakan tugas sebagai teknisi, operator, atau juru ikat."
+      },
+      {
+        "q": "Empat hal yang dicek sebelum memakai forklift menurut artikel adalah...",
+        "opsi": [
+          "Rem, klakson, lampu, dan garpu",
+          "Warna cat, jok, radio, dan ban cadangan",
+          "Nomor seri, merek, harga, dan tahun",
+          "Rak, label, lakban, dan kardus"
+        ],
+        "jawab": 0,
+        "bahas": "Rem, klakson, lampu, dan garpu adalah bagian yang menentukan keselamatan."
+      },
+      {
+        "q": "Apa kebiasaan sederhana yang disarankan pada pejalan kaki dan operator saat berpapasan?",
+        "opsi": [
+          "Saling membelakangi",
+          "Kontak mata sebelum menyeberang jalur",
+          "Menyeberang secepat mungkin",
+          "Berdiri di bawah garpu yang terangkat"
+        ],
+        "jawab": 1,
+        "bahas": "Kontak mata menandakan operator dan pejalan kaki saling tahu posisi. Jangan pernah berdiri di bawah beban terangkat."
+      }
+    ]
   }
 }

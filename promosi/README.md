@@ -81,6 +81,7 @@ Tips singkat:
 | L45 | Surat Jalan vs Invoice: Dokumen Barang dan Dokumen Tagihan | 2026-12-02 | [L45-surat-jalan-vs-invoice.md](L45-surat-jalan-vs-invoice.md) |
 | L46 | Jenjang Karier Logistik: dari Staf Gudang sampai Manajer | 2026-12-03 | [L46-jenjang-karier-logistik.md](L46-jenjang-karier-logistik.md) |
 | L47 | Dropship vs Fulfillment: Pilih yang Mana untuk Jualan Online? | 2026-12-04 | [L47-dropship-vs-fulfillment.md](L47-dropship-vs-fulfillment.md) |
+| L48 | K3 Gudang: Jalur Forklift dan Pejalan Kaki yang Aman | 2026-12-05 | [L48-k3-gudang.md](L48-k3-gudang.md) |
 
 Catatan: L01 sampai L20 tayang di tanggal yang sama (2026-11-02). Jangan posting semuanya sekaligus. Jadwalkan satu artikel per hari (atau satu sampai dua per hari) dan hitung urutan H, H+1, dan seterusnya dari hari kamu mulai mempromosikan artikel itu.
 

@@ -62,6 +62,14 @@
     "artikel": "L06"
   },
   {
+    "istilah": "APD",
+    "alias": [
+      "alat pelindung diri"
+    ],
+    "arti": "Alat pelindung diri, misalnya sepatu keselamatan dan rompi terang, yang dipakai pekerja di area berisiko seperti jalur forklift. APD adalah lapisan terakhir, setelah pemisahan jalur.",
+    "artikel": "L48"
+  },
+  {
     "istilah": "Asuransi pengiriman",
     "alias": [
       "asuransi paket",
@@ -470,6 +478,14 @@
     "artikel": "L12"
   },
   {
+    "istilah": "KKNI",
+    "alias": [
+      "Kerangka Kualifikasi Nasional Indonesia"
+    ],
+    "arti": "Kerangka penjenjangan kualifikasi kompetensi nasional yang terdiri atas 9 jenjang dan menghubungkan pendidikan, pelatihan kerja, serta pengalaman kerja.",
+    "artikel": "L46"
+  },
+  {
     "istilah": "Kode lokasi rak",
     "alias": [
       "alamat rak",
@@ -477,14 +493,6 @@
     ],
     "arti": "Alamat unik tempat sebuah barang disimpan di gudang, biasanya tersusun dari zona, lorong, rak, dan tingkat, misalnya A-03-02-B. Kode ini harus konsisten dan cocok dengan label di rak.",
     "artikel": "L32"
-  },
-  {
-    "istilah": "KKNI",
-    "alias": [
-      "Kerangka Kualifikasi Nasional Indonesia"
-    ],
-    "arti": "Kerangka penjenjangan kualifikasi kompetensi nasional yang terdiri atas 9 jenjang dan menghubungkan pendidikan, pelatihan kerja, serta pengalaman kerja.",
-    "artikel": "L46"
   },
   {
     "istilah": "KPI gudang",
@@ -552,6 +560,14 @@
     ],
     "arti": "Kartu tanda kewenangan untuk bertugas sebagai teknisi, operator, atau juru ikat pesawat angkat dan angkut, termasuk forklift. Di lapangan sering disebut SIO.",
     "artikel": "L10"
+  },
+  {
+    "istilah": "Lisensi K3",
+    "alias": [
+      "SIO"
+    ],
+    "arti": "Kartu tanda kewenangan untuk melaksanakan tugas sebagai teknisi, operator, atau juru ikat pesawat angkat dan angkut, termasuk operator forklift. Di lapangan sering disebut SIO.",
+    "artikel": "L48"
   },
   {
     "istilah": "Logistik",
