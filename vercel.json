@@ -236,8 +236,8 @@
   },
   {
    "source": "/materi/l45-surat-jalan-vs-invoice",
-   "destination": "/blog",
-   "permanent": false
+   "destination": "/blog/surat-jalan-vs-invoice",
+   "permanent": true
   },
   {
    "source": "/materi/l46-jalur-karier-di-logistik",
