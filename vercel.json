@@ -241,8 +241,8 @@
   },
   {
    "source": "/materi/l46-jalur-karier-di-logistik",
-   "destination": "/blog",
-   "permanent": false
+   "destination": "/blog/jenjang-karier-logistik",
+   "permanent": true
   },
   {
    "source": "/materi/l47-dropship-vs-fulfillment",
