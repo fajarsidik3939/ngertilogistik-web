@@ -281,6 +281,14 @@
     "artikel": "L05"
   },
   {
+    "istilah": "ERP",
+    "alias": [
+      "enterprise resource planning"
+    ],
+    "arti": "Sistem yang mengelola proses perusahaan secara luas, misalnya akuntansi dan pengelolaan pesanan. Bisa dihubungkan dengan sistem gudang.",
+    "artikel": "L49"
+  },
+  {
     "istilah": "EXW",
     "alias": [
       "Ex Works"
@@ -560,14 +568,6 @@
     ],
     "arti": "Kartu tanda kewenangan untuk bertugas sebagai teknisi, operator, atau juru ikat pesawat angkat dan angkut, termasuk forklift. Di lapangan sering disebut SIO.",
     "artikel": "L10"
-  },
-  {
-    "istilah": "Lisensi K3",
-    "alias": [
-      "SIO"
-    ],
-    "arti": "Kartu tanda kewenangan untuk melaksanakan tugas sebagai teknisi, operator, atau juru ikat pesawat angkat dan angkut, termasuk operator forklift. Di lapangan sering disebut SIO.",
-    "artikel": "L48"
   },
   {
     "istilah": "Logistik",
@@ -1071,6 +1071,15 @@
     "alias": [],
     "arti": "Metode picking yang mengelompokkan pesanan menjadi gelombang, misalnya berdasarkan jadwal truk, tujuan pengiriman, atau prioritas, lalu mengambilnya berurutan. Butuh perencanaan matang karena sulit diubah setelah dimulai.",
     "artikel": "L22"
+  },
+  {
+    "istilah": "WMS",
+    "alias": [
+      "warehouse management system",
+      "sistem manajemen gudang"
+    ],
+    "arti": "Sistem untuk mengendalikan operasi gudang, mencatat lokasi, stok, dan pergerakan barang sejak masuk sampai keluar.",
+    "artikel": "L49"
   },
   {
     "istilah": "XLOOKUP",

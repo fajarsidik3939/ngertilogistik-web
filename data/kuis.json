@@ -2926,5 +2926,66 @@
         "bahas": "Kontak mata menandakan operator dan pejalan kaki saling tahu posisi. Jangan pernah berdiri di bawah beban terangkat."
       }
     ]
+  },
+  "L49": {
+    "slug": "wms-adalah",
+    "judul": "WMS Adalah Apa? Fungsi, Cara Kerja, dan Persiapannya",
+    "soal": [
+      {
+        "q": "Apa kepanjangan WMS?",
+        "opsi": [
+          "Warehouse management system",
+          "Warehouse moving schedule",
+          "Weight measurement standard",
+          "Work monitoring sheet"
+        ],
+        "jawab": 0,
+        "bahas": "WMS adalah warehouse management system, sistem manajemen gudang."
+      },
+      {
+        "q": "Apa yang terutama dicatat WMS?",
+        "opsi": [
+          "Gaji seluruh karyawan",
+          "Lokasi, stok, dan pergerakan barang",
+          "Laporan pajak perusahaan",
+          "Iklan produk"
+        ],
+        "jawab": 1,
+        "bahas": "WMS mencatat di mana barang berada, berapa jumlahnya, dan bagaimana ia bergerak."
+      },
+      {
+        "q": "Apa yang dibuat sistem saat pesanan masuk?",
+        "opsi": [
+          "Kontrak sewa gudang",
+          "Daftar gaji",
+          "Daftar ambil lengkap dengan lokasi",
+          "Kode SKU baru untuk semua barang"
+        ],
+        "jawab": 2,
+        "bahas": "Saat ada pesanan, sistem membuat daftar ambil beserta lokasinya."
+      },
+      {
+        "q": "Mana yang menggambarkan perbedaan WMS dan ERP?",
+        "opsi": [
+          "ERP hanya untuk forklift",
+          "WMS hanya untuk akuntansi",
+          "Keduanya tidak bisa dihubungkan",
+          "WMS fokus di gudang, ERP mencakup proses perusahaan yang lebih luas"
+        ],
+        "jawab": 3,
+        "bahas": "ERP menangani antara lain akuntansi dan pengelolaan pesanan, sedangkan WMS fokus di gudang. Keduanya bisa disinkronkan."
+      },
+      {
+        "q": "Apa yang sebaiknya dilakukan sebelum memasang WMS?",
+        "opsi": [
+          "Menghapus semua label rak",
+          "Merapikan kode barang, lokasi, proses, dan data stok",
+          "Menghentikan pengecekan fisik",
+          "Menunda latihan tim"
+        ],
+        "jawab": 1,
+        "bahas": "Data lama yang berantakan akan menghasilkan laporan yang berantakan di sistem baru."
+      }
+    ]
   }
 }
