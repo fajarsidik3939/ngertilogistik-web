@@ -246,8 +246,8 @@
   },
   {
    "source": "/materi/l47-dropship-vs-fulfillment",
-   "destination": "/blog",
-   "permanent": false
+   "destination": "/blog/dropship-vs-fulfillment",
+   "permanent": true
   },
   {
    "source": "/materi/l48-k3-gudang-forklift-jalur-pejalan-kaki",
