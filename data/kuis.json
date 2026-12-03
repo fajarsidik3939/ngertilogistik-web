@@ -2987,5 +2987,66 @@
         "bahas": "Data lama yang berantakan akan menghasilkan laporan yang berantakan di sistem baru."
       }
     ]
+  },
+  "L50": {
+    "slug": "arti-status-resi",
+    "judul": "Arti Status Resi: Cara Membaca Pelacakan Paket dari Awal sampai Diterima",
+    "soal": [
+      {
+        "q": "Apa arti status transit?",
+        "opsi": [
+          "Paket sedang berpindah antarlokasi",
+          "Paket sudah diterima",
+          "Paket pasti hilang",
+          "Label baru dibuat"
+        ],
+        "jawab": 0,
+        "bahas": "Transit berarti paket sudah dikirim dan sedang bergerak antarlokasi."
+      },
+      {
+        "q": "Saat status baru menyatakan label dibuat, apa yang perlu diingat?",
+        "opsi": [
+          "Paket sudah diantar",
+          "Paket belum tentu sudah dipegang kurir",
+          "Paket pasti di hub tujuan",
+          "Paket sedang diretur"
+        ],
+        "jawab": 1,
+        "bahas": "Pada tahap ini bisa jadi penjual baru memasukkan data."
+      },
+      {
+        "q": "Apa tiga hal yang sebaiknya dibaca sekaligus?",
+        "opsi": [
+          "Harga, merek, warna",
+          "Berat, ukuran, ongkir",
+          "Status, waktu, dan lokasi",
+          "Nama toko, promo, ulasan"
+        ],
+        "jawab": 2,
+        "bahas": "Status perlu dibaca bersama waktu dan lokasinya."
+      },
+      {
+        "q": "Apa patokan utama untuk menilai paket terlambat?",
+        "opsi": [
+          "Perasaan pembeli",
+          "Pengalaman orang lain",
+          "Jumlah baris status",
+          "Estimasi layanan"
+        ],
+        "jawab": 3,
+        "bahas": "Bandingkan catatan pelacakan dengan estimasi layanan."
+      },
+      {
+        "q": "Orang tak dikenal mengirim file APK yang disebut foto paket. Apa tindakan aman?",
+        "opsi": [
+          "Jangan dibuka, cek resi lewat saluran resmi",
+          "Pasang lalu cek isinya",
+          "Kirim OTP untuk verifikasi",
+          "Teruskan ke teman"
+        ],
+        "jawab": 0,
+        "bahas": "File APK berkedok resi atau foto paket adalah modus penipuan."
+      }
+    ]
   }
 }

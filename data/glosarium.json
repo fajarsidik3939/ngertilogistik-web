@@ -644,6 +644,15 @@
     "artikel": "L17"
   },
   {
+    "istilah": "Out for delivery",
+    "alias": [
+      "dibawa kurir",
+      "sedang diantar"
+    ],
+    "arti": "Status pelacakan yang menunjukkan paket sudah keluar untuk diantar ke alamat tujuan. Belum menjamin paket sampai pada hari yang sama.",
+    "artikel": "L50"
+  },
+  {
     "istilah": "Outbound",
     "alias": [
       "barang keluar"

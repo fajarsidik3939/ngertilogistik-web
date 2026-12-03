@@ -83,6 +83,7 @@ Tips singkat:
 | L47 | Dropship vs Fulfillment: Pilih yang Mana untuk Jualan Online? | 2026-12-04 | [L47-dropship-vs-fulfillment.md](L47-dropship-vs-fulfillment.md) |
 | L48 | K3 Gudang: Jalur Forklift dan Pejalan Kaki yang Aman | 2026-12-05 | [L48-k3-gudang.md](L48-k3-gudang.md) |
 | L49 | WMS Adalah Apa? Fungsi, Cara Kerja, dan Persiapannya | 2026-12-06 | [L49-wms-adalah.md](L49-wms-adalah.md) |
+| L50 | Arti Status Resi: Cara Membaca Pelacakan Paket dari Awal sampai Diterima | 2026-12-07 | [L50-arti-status-resi.md](L50-arti-status-resi.md) |
 
 Catatan: L01 sampai L20 tayang di tanggal yang sama (2026-11-02). Jangan posting semuanya sekaligus. Jadwalkan satu artikel per hari (atau satu sampai dua per hari) dan hitung urutan H, H+1, dan seterusnya dari hari kamu mulai mempromosikan artikel itu.
 
