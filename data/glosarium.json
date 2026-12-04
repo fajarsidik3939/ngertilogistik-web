@@ -211,6 +211,14 @@
     "artikel": "L15"
   },
   {
+    "istilah": "Cut-off",
+    "alias": [
+      "pisah batas"
+    ],
+    "arti": "Batas waktu yang memisahkan transaksi yang sudah dan belum masuk dalam hitungan stok, supaya angka fisik dan catatan bisa dibandingkan.",
+    "artikel": "L51"
+  },
+  {
     "istilah": "Cycle count",
     "alias": [
       "cycle counting",
@@ -922,6 +930,14 @@
     "alias": [],
     "arti": "Berkurangnya barang, misalnya karena dicuri atau rusak. Salah satu kelompok penyebab catatan stok tidak akurat.",
     "artikel": "L14"
+  },
+  {
+    "istilah": "Sistem perpetual",
+    "alias": [
+      "perpetual inventory system"
+    ],
+    "arti": "Sistem pencatatan persediaan yang catatan stoknya diperbarui terus-menerus setiap ada pergerakan barang.",
+    "artikel": "L51"
   },
   {
     "istilah": "SKKNI",

@@ -3048,5 +3048,66 @@
         "bahas": "File APK berkedok resi atau foto paket adalah modus penipuan."
       }
     ]
+  },
+  "L51": {
+    "slug": "frekuensi-stock-opname",
+    "judul": "Stock Opname Setahun Sekali, Apakah Cukup?",
+    "soal": [
+      {
+        "q": "Apa yang digambarkan oleh hasil stock opname?",
+        "opsi": [
+          "Kondisi stok saat dihitung",
+          "Stok sepanjang tahun depan",
+          "Penjualan bulan berikutnya",
+          "Kapasitas gudang"
+        ],
+        "jawab": 0,
+        "bahas": "Setelah dihitung, barang kembali bergerak sehingga hasil hanya potret saat itu."
+      },
+      {
+        "q": "Apa risiko selisih yang baru ketahuan berbulan-bulan kemudian?",
+        "opsi": [
+          "Rak otomatis penuh",
+          "Penyebabnya sulit dilacak",
+          "Barang pasti rusak",
+          "Sistem berhenti"
+        ],
+        "jawab": 1,
+        "bahas": "Transaksi yang harus diperiksa sudah banyak dan ingatan orang memudar."
+      },
+      {
+        "q": "Apa itu cycle count?",
+        "opsi": [
+          "Menghitung semua stok setahun sekali",
+          "Menghitung uang kas",
+          "Menghitung sebagian stok secara bergiliran dan rutin",
+          "Mengganti label rak"
+        ],
+        "jawab": 2,
+        "bahas": "Cycle count membagi hitungan menjadi bagian kecil yang berulang."
+      },
+      {
+        "q": "Barang mana yang sebaiknya dihitung lebih sering?",
+        "opsi": [
+          "Yang kemasannya paling bagus",
+          "Yang tidak pernah disimpan",
+          "Yang namanya paling pendek",
+          "Yang bernilai tinggi atau sering bergerak"
+        ],
+        "jawab": 3,
+        "bahas": "Risikonya lebih besar sehingga perlu giliran lebih sering."
+      },
+      {
+        "q": "Apa yang dilakukan sebelum mengoreksi angka selisih?",
+        "opsi": [
+          "Langsung menghapus data",
+          "Mencari penyebabnya",
+          "Menunggu opname berikutnya",
+          "Menambah rak"
+        ],
+        "jawab": 1,
+        "bahas": "Tanpa mencari penyebab, selisih yang sama bisa terulang."
+      }
+    ]
   }
 }
