@@ -251,8 +251,8 @@
   },
   {
    "source": "/materi/l48-k3-gudang-forklift-jalur-pejalan-kaki",
-   "destination": "/blog",
-   "permanent": false
+   "destination": "/blog/k3-gudang",
+   "permanent": true
   },
   {
    "source": "/materi/l49-wms-itu-apa",
