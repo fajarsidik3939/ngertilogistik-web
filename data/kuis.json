@@ -3109,5 +3109,66 @@
         "bahas": "Tanpa mencari penyebab, selisih yang sama bisa terulang."
       }
     ]
+  },
+  "L52": {
+    "slug": "laporan-stok-harian",
+    "judul": "Laporan Stok Harian: Isi, Format, dan Cara Membuatnya",
+    "soal": [
+      {
+        "q": "Apa rumus stok akhir?",
+        "opsi": [
+          "Stok awal + keluar - masuk",
+          "Stok awal + masuk - keluar",
+          "Masuk + keluar",
+          "Stok fisik - stok awal"
+        ],
+        "jawab": 1,
+        "bahas": "Barang masuk menambah dan barang keluar mengurangi stok awal."
+      },
+      {
+        "q": "Dari mana stok awal hari ini diambil?",
+        "opsi": [
+          "Dari perkiraan admin",
+          "Dari jumlah pesanan besok",
+          "Dari stok akhir hari sebelumnya",
+          "Dari kapasitas rak"
+        ],
+        "jawab": 2,
+        "bahas": "Bila berbeda, ada perubahan yang perlu diperiksa."
+      },
+      {
+        "q": "Apa yang dilakukan bila hitung fisik berbeda dengan catatan?",
+        "opsi": [
+          "Catat selisih lalu telusuri penyebabnya",
+          "Langsung ubah angka tanpa catatan",
+          "Hapus barang dari laporan",
+          "Tunggu sampai akhir tahun"
+        ],
+        "jawab": 0,
+        "bahas": "Selisih ditulis apa adanya, kemudian ditelusuri."
+      },
+      {
+        "q": "Apa ciri kartu stok?",
+        "opsi": [
+          "Hanya dibuat setahun sekali",
+          "Memuat daftar gaji",
+          "Merangkum jadwal kendaraan",
+          "Mengikuti satu barang beserta saldo berjalannya"
+        ],
+        "jawab": 3,
+        "bahas": "Kartu stok mencatat setiap pergerakan satu barang."
+      },
+      {
+        "q": "Bagaimana mengisi selisih untuk barang yang tidak dihitung hari itu?",
+        "opsi": [
+          "Angka nol",
+          "Tanda strip",
+          "Sama dengan stok akhir",
+          "Sama dengan barang masuk"
+        ],
+        "jawab": 1,
+        "bahas": "Nol berarti sudah dihitung dan cocok."
+      }
+    ]
   }
 }

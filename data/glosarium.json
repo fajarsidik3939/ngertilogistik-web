@@ -494,6 +494,14 @@
     "artikel": "L12"
   },
   {
+    "istilah": "Kartu stok",
+    "alias": [
+      "stock card"
+    ],
+    "arti": "Catatan pergerakan satu barang: tanggal, jumlah masuk, jumlah keluar, dan saldo berjalannya.",
+    "artikel": "L52"
+  },
+  {
     "istilah": "KKNI",
     "alias": [
       "Kerangka Kualifikasi Nasional Indonesia"
@@ -524,6 +532,14 @@
     "alias": [],
     "arti": "Bagian logistik di transportasi dan pengantaran barang ke penerima. Kurir adalah ujung yang paling terlihat, sedangkan pekerjaan logistik lain terjadi sebelumnya.",
     "artikel": "L05"
+  },
+  {
+    "istilah": "Laporan stok",
+    "alias": [
+      "stock report"
+    ],
+    "arti": "Rangkuman stok awal, barang masuk, barang keluar, dan stok akhir banyak barang dalam satu periode.",
+    "artikel": "L52"
   },
   {
     "istilah": "Laporan umur stok",
