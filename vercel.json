@@ -256,8 +256,8 @@
   },
   {
    "source": "/materi/l49-wms-itu-apa",
-   "destination": "/blog",
-   "permanent": false
+   "destination": "/blog/wms-adalah",
+   "permanent": true
   },
   {
    "source": "/materi/l50-cara-baca-resi-status-tracking",
