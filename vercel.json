@@ -261,8 +261,8 @@
   },
   {
    "source": "/materi/l50-cara-baca-resi-status-tracking",
-   "destination": "/blog",
-   "permanent": false
+   "destination": "/blog/arti-status-resi",
+   "permanent": true
   },
   {
    "source": "/materi/l51-salah-kaprah-stock-opname-setahun-sekali-cukup",
