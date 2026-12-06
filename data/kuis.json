@@ -3170,5 +3170,66 @@
         "bahas": "Nol berarti sudah dihitung dan cocok."
       }
     ]
+  },
+  "L53": {
+    "slug": "just-in-time-jit",
+    "judul": "Just in Time (JIT) Adalah: Arti, Cara Kerja, dan Risikonya",
+    "soal": [
+      {
+        "q": "Apa inti dari just in time (JIT)?",
+        "opsi": [
+          "Menimbun stok sebanyak mungkin",
+          "Barang datang tepat saat dibutuhkan, sejumlah yang dibutuhkan",
+          "Membeli barang saat harga paling murah",
+          "Mengirim barang tanpa dokumen"
+        ],
+        "jawab": 1,
+        "bahas": "JIT membuat dan mengirim yang dibutuhkan, saat dibutuhkan, dalam jumlah yang dibutuhkan."
+      },
+      {
+        "q": "Alat apa yang menjadi pusat proses JIT menurut Toyota?",
+        "opsi": [
+          "Kanban",
+          "Surat jalan",
+          "Kartu garansi",
+          "Faktur pajak"
+        ],
+        "jawab": 0,
+        "bahas": "Sistem Kanban memberi tanda kapan suku cadang perlu diisi ulang."
+      },
+      {
+        "q": "Manakah yang termasuk manfaat JIT?",
+        "opsi": [
+          "Stok selalu melimpah",
+          "Pemasok tidak perlu tepat waktu",
+          "Biaya penyimpanan lebih rendah dan arus kas lebih lega",
+          "Tidak ada risiko sama sekali"
+        ],
+        "jawab": 2,
+        "bahas": "Stok tipis menekan biaya simpan dan modal yang tertahan."
+      },
+      {
+        "q": "Apa risiko utama JIT?",
+        "opsi": [
+          "Barang cepat usang di gudang",
+          "Ruang gudang terlalu penuh",
+          "Biaya simpan membengkak",
+          "Gangguan pasokan cepat terasa karena stok tipis"
+        ],
+        "jawab": 3,
+        "bahas": "Dengan cadangan yang tipis, satu kiriman terlambat bisa menghentikan produksi."
+      },
+      {
+        "q": "Bagaimana cara menekan risiko JIT untuk barang kritis?",
+        "opsi": [
+          "Bergantung pada satu pemasok saja",
+          "Hindari satu titik kegagalan dan sisakan cadangan",
+          "Menghapus semua stok pengaman",
+          "Mengabaikan jadwal pemasok"
+        ],
+        "jawab": 1,
+        "bahas": "Pemasok alternatif dan cadangan untuk komponen kritis mengurangi kerentanan."
+      }
+    ]
   }
 }

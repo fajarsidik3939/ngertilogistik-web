@@ -486,6 +486,23 @@
     "artikel": "L24"
   },
   {
+    "istilah": "Just in time (JIT)",
+    "alias": [
+      "JIT",
+      "just-in-time"
+    ],
+    "arti": "Cara mengelola persediaan dan produksi agar bahan atau barang datang tepat saat dibutuhkan, dalam jumlah yang dibutuhkan. Stok dan biaya simpan menyusut, tetapi sistem ini butuh pemasok andal dan rawan bila pasokan terganggu.",
+    "artikel": "L53"
+  },
+  {
+    "istilah": "Kanban",
+    "alias": [
+      "sistem kanban"
+    ],
+    "arti": "Alat penanda dalam sistem tarik yang memberi tahu kapan suku cadang atau bahan di lini produksi perlu diisi ulang, sehingga stok yang tersedia tetap minim.",
+    "artikel": "L53"
+  },
+  {
     "istilah": "Kargo udara",
     "alias": [
       "angkutan udara"

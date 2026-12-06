@@ -86,6 +86,7 @@ Tips singkat:
 | L50 | Arti Status Resi: Cara Membaca Pelacakan Paket dari Awal sampai Diterima | 2026-12-07 | [L50-arti-status-resi.md](L50-arti-status-resi.md) |
 | L51 | Stock Opname Setahun Sekali, Apakah Cukup? | 2026-12-08 | [L51-frekuensi-stock-opname.md](L51-frekuensi-stock-opname.md) |
 | L52 | Laporan Stok Harian: Isi, Format, dan Cara Membuatnya | 2026-12-09 | [L52-laporan-stok-harian.md](L52-laporan-stok-harian.md) |
+| L53 | Just in Time (JIT) Adalah: Arti, Cara Kerja, dan Risikonya | 2026-12-10 | [L53-just-in-time-jit.md](L53-just-in-time-jit.md) |
 
 Catatan: L01 sampai L20 tayang di tanggal yang sama (2026-11-02). Jangan posting semuanya sekaligus. Jadwalkan satu artikel per hari (atau satu sampai dua per hari) dan hitung urutan H, H+1, dan seterusnya dari hari kamu mulai mempromosikan artikel itu.
 

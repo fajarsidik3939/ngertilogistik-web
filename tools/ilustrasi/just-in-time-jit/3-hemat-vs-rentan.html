@@ -1,0 +1,23 @@
+<style>
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px}
+.two .card{padding:18px 18px 20px}
+.two svg{display:block;width:100%;height:230px;background:#0F1930;border-radius:12px;margin-bottom:16px}
+.tag{font:700 15px 'JetBrains Mono';letter-spacing:.1em;padding:5px 10px;border-radius:7px;display:inline-block}
+.tag.bad{background:rgba(255,138,122,.14)}.tag.ok{background:rgba(126,226,168,.14)}
+</style>
+<span class="k">Pertukaran</span>
+<h1>Stok tebal vs <em>stok tipis</em></h1>
+<p class="sub">Tidak ada yang gratis: hemat atau aman.</p>
+<div class="two">
+ <div class="card"><svg viewBox="0 0 500 270">
+  <g fill="#9CA3AF" stroke="#0F1930" stroke-width="3"><rect x="90" y="190" width="90" height="50"/><rect x="190" y="190" width="90" height="50"/><rect x="290" y="190" width="90" height="50"/><rect x="140" y="140" width="90" height="50"/><rect x="240" y="140" width="90" height="50"/><rect x="190" y="90" width="90" height="50"/></g>
+  </svg>
+  <span class="tag ok">AMAN</span><div class="t">Stok tebal</div><div class="d">Tahan gangguan, tetapi biaya simpan tinggi dan modal tertahan.</div></div>
+ <div class="card"><svg viewBox="0 0 500 270">
+  <g fill="#9CA3AF" stroke="#0F1930" stroke-width="3"><rect x="190" y="190" width="90" height="50"/></g>
+  <path d="M60 240H440" stroke="#CBD2DC" stroke-width="4"/>
+  <path d="M330 120l50 50M380 120l-50 50" stroke="#FF8A7A" stroke-width="6" stroke-linecap="round"/>
+  </svg>
+  <span class="tag bad">HEMAT, RENTAN</span><div class="t">Stok tipis (JIT)</div><div class="d">Biaya rendah, tetapi satu kiriman terlambat langsung terasa.</div></div>
+</div>
+{{FOOT}}
