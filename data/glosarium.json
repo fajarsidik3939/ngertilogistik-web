@@ -551,6 +551,14 @@
     "artikel": "L05"
   },
   {
+    "istilah": "Label karton",
+    "alias": [
+      "label kardus"
+    ],
+    "arti": "Tanda pengenal pada sisi karton yang menjelaskan isinya tanpa harus dibuka, misalnya SKU, nama barang, jumlah, batch, dan tujuan.",
+    "artikel": "L54"
+  },
+  {
     "istilah": "Laporan stok",
     "alias": [
       "stock report"
@@ -1022,6 +1030,14 @@
     "alias": [],
     "arti": "Kerusakan barang. Salah satu kelompok penyebab catatan stok tidak akurat.",
     "artikel": "L14"
+  },
+  {
+    "istilah": "SSCC",
+    "alias": [
+      "Serial Shipping Container Code"
+    ],
+    "arti": "Nomor seri unik dalam standar GS1 untuk mengenali satu unit logistik, yaitu barang yang disiapkan untuk diangkut atau disimpan.",
+    "artikel": "L54"
   },
   {
     "istilah": "Stock opname",

@@ -3231,5 +3231,66 @@
         "bahas": "Pemasok alternatif dan cadangan untuk komponen kritis mengurangi kerentanan."
       }
     ]
+  },
+  "L54": {
+    "slug": "label-karton-gudang",
+    "judul": "Label Karton Gudang: Isi Minimal, Contoh, dan Posisi Tempel",
+    "soal": [
+      {
+        "q": "Manakah isi minimal yang selalu perlu ada di label karton?",
+        "opsi": [
+          "SKU, nama barang, dan jumlah beserta satuan",
+          "Harga jual dan diskon",
+          "Nama petugas gudang saja",
+          "Warna lakban"
+        ],
+        "jawab": 0,
+        "bahas": "SKU, nama, dan jumlah bersatuan membuat isi karton dikenali tanpa dibuka."
+      },
+      {
+        "q": "Mengapa angka jumlah isi perlu disertai satuan?",
+        "opsi": [
+          "Agar label lebih panjang",
+          "Agar karton lebih berat",
+          "Agar angka seperti 24 tidak disalahartikan sebagai pcs atau pak",
+          "Agar barcode tidak diperlukan"
+        ],
+        "jawab": 2,
+        "bahas": "Angka tanpa satuan bisa berarti botol, pak, atau satuan lain."
+      },
+      {
+        "q": "Di mana label sebaiknya ditempel?",
+        "opsi": [
+          "Hanya di sisi bawah",
+          "Di sisi tegak yang tetap terlihat saat ditumpuk",
+          "Hanya di sisi atas",
+          "Di sambungan lakban"
+        ],
+        "jawab": 1,
+        "bahas": "Label di sisi tegak tetap terbaca setelah karton disusun."
+      },
+      {
+        "q": "Pada label logistik GS1, elemen apa yang wajib ada?",
+        "opsi": [
+          "Harga barang",
+          "Foto produk",
+          "Nama kurir",
+          "SSCC"
+        ],
+        "jawab": 3,
+        "bahas": "SSCC adalah nomor seri unik untuk tiap unit logistik."
+      },
+      {
+        "q": "Apa fungsi simbol penanganan menurut standar ISO 780?",
+        "opsi": [
+          "Menggantikan seluruh label gudang",
+          "Menyampaikan instruksi cara memperlakukan kemasan",
+          "Mencatat jumlah stok",
+          "Menentukan harga ongkir"
+        ],
+        "jawab": 1,
+        "bahas": "Simbol penanganan melengkapi label, bukan menggantikannya."
+      }
+    ]
   }
 }
