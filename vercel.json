@@ -266,8 +266,8 @@
   },
   {
    "source": "/materi/l51-salah-kaprah-stock-opname-setahun-sekali-cukup",
-   "destination": "/blog",
-   "permanent": false
+   "destination": "/blog/frekuensi-stock-opname",
+   "permanent": true
   },
   {
    "source": "/materi/l52-laporan-stok-harian",
