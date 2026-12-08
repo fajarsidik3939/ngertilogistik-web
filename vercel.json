@@ -271,8 +271,8 @@
   },
   {
    "source": "/materi/l52-laporan-stok-harian",
-   "destination": "/blog",
-   "permanent": false
+   "destination": "/blog/laporan-stok-harian",
+   "permanent": true
   },
   {
    "source": "/materi/l53-just-in-time-jit",
