@@ -3292,5 +3292,66 @@
         "bahas": "Simbol penanganan melengkapi label, bukan menggantikannya."
       }
     ]
+  },
+  "L55": {
+    "slug": "analisis-abc-persediaan",
+    "judul": "Analisis ABC Persediaan: Arti, Cara Menghitung, dan Contohnya",
+    "soal": [
+      {
+        "q": "Apa dasar pengelompokan yang umum dalam analisis ABC?",
+        "opsi": [
+          "Warna dan ukuran kemasan",
+          "Nilai pemakaian tiap barang dalam satu periode",
+          "Urutan abjad nama barang",
+          "Tanggal barang pertama masuk"
+        ],
+        "jawab": 1,
+        "bahas": "Nilai pemakaian adalah jumlah terpakai atau terjual dikali harga satuan."
+      },
+      {
+        "q": "Bagaimana ciri umum barang kelas A?",
+        "opsi": [
+          "Jenisnya paling banyak dan nilainya kecil",
+          "Barang yang tidak pernah keluar",
+          "Jenisnya sedikit tetapi porsi nilainya terbesar",
+          "Barang yang harganya selalu paling murah"
+        ],
+        "jawab": 2,
+        "bahas": "Kelas A sedikit jenisnya, besar nilainya, dan diawasi paling ketat."
+      },
+      {
+        "q": "Setelah nilai tiap barang diurutkan dan porsinya dihitung, apa langkah selanjutnya?",
+        "opsi": [
+          "Menghitung persentase kumulatif lalu menetapkan batas kelas",
+          "Menghapus barang bernilai kecil",
+          "Menyamakan harga semua barang",
+          "Mengacak urutan barang"
+        ],
+        "jawab": 0,
+        "bahas": "Persentase kumulatif dipakai untuk menentukan batas kelas A, B, dan C."
+      },
+      {
+        "q": "Pernyataan mana yang benar tentang batas persentase kelas?",
+        "opsi": [
+          "Selalu sama untuk semua usaha",
+          "Ditentukan oleh warna label",
+          "Hanya boleh ditetapkan sekali seumur usaha",
+          "Tidak ada angka baku, sesuaikan dengan data"
+        ],
+        "jawab": 3,
+        "bahas": "Angka yang sering dikutip hanyalah titik awal, bukan aturan."
+      },
+      {
+        "q": "Suku cadang murah yang bisa menghentikan mesin sebaiknya diperlakukan bagaimana?",
+        "opsi": [
+          "Diabaikan karena masuk kelas C",
+          "Dibuang dari daftar stok",
+          "Ditandai sebagai barang kritis walau nilainya kecil",
+          "Harganya dinaikkan agar masuk kelas A"
+        ],
+        "jawab": 2,
+        "bahas": "Nilai bukan satu-satunya ukuran penting."
+      }
+    ]
   }
 }

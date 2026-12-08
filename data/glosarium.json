@@ -53,6 +53,14 @@
     "artikel": "L23"
   },
   {
+    "istilah": "Analisis XYZ",
+    "alias": [
+      "klasifikasi XYZ"
+    ],
+    "arti": "Pengelompokan barang menurut keteraturan permintaannya: X sering dan mudah ditebak, Y lebih jarang, Z jarang dan tidak teratur. Sering dipakai untuk melengkapi analisis ABC.",
+    "artikel": "L55"
+  },
+  {
     "istilah": "Angka pembagi",
     "alias": [
       "faktor dim",
@@ -666,6 +674,14 @@
     ],
     "arti": "Angkutan barang dengan paling sedikit dua moda berbeda atas dasar satu kontrak, dari tempat barang diterima sampai diserahkan ke penerima. Contohnya truk ke pelabuhan, kapal menyeberang, lalu truk lagi ke gudang tujuan.",
     "artikel": "L12"
+  },
+  {
+    "istilah": "Nilai pemakaian",
+    "alias": [
+      "annual usage value"
+    ],
+    "arti": "Jumlah barang yang terpakai atau terjual dalam satu periode dikali harga satuannya. Dipakai sebagai dasar umum analisis ABC.",
+    "artikel": "L55"
   },
   {
     "istilah": "Nomor resi",
