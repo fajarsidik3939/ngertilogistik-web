@@ -276,8 +276,8 @@
   },
   {
    "source": "/materi/l53-just-in-time-jit",
-   "destination": "/blog",
-   "permanent": false
+   "destination": "/blog/just-in-time-jit",
+   "permanent": true
   },
   {
    "source": "/materi/l54-label-karton-yang-benar",
