@@ -209,6 +209,15 @@
     "artikel": "L10"
   },
   {
+    "istilah": "COD",
+    "alias": [
+      "cash on delivery",
+      "bayar di tempat"
+    ],
+    "arti": "Metode bayar di tempat: pembeli membayar saat paket tiba, lalu uangnya diteruskan sampai ke penjual.",
+    "artikel": "L56"
+  },
+  {
     "istilah": "Cross-docking",
     "alias": [
       "cross docking",

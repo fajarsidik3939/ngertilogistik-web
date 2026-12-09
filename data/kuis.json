@@ -3353,5 +3353,66 @@
         "bahas": "Nilai bukan satu-satunya ukuran penting."
       }
     ]
+  },
+  "L56": {
+    "slug": "cod-bayar-di-tempat",
+    "judul": "COD Adalah: Cara Kerja Bayar di Tempat dan Risikonya bagi Logistik",
+    "soal": [
+      {
+        "q": "Kapan pembeli membayar pada metode COD?",
+        "opsi": [
+          "Saat memesan",
+          "Saat paket tiba",
+          "Setelah masa komplain selesai",
+          "Saat paket diserahkan ke kurir"
+        ],
+        "jawab": 1,
+        "bahas": "COD berarti bayar di tempat, saat paket sampai di tangan pembeli."
+      },
+      {
+        "q": "Tugas apa yang bertambah bagi logistik pada kiriman COD?",
+        "opsi": [
+          "Menentukan harga barang",
+          "Membuat foto produk",
+          "Menagih dan menyetorkan uang",
+          "Memproduksi barang"
+        ],
+        "jawab": 2,
+        "bahas": "Selain mengantar, ada uang yang harus ditagih, disetor, dan ditelusuri."
+      },
+      {
+        "q": "Apa yang sebaiknya dilakukan sebelum paket COD dikirim?",
+        "opsi": [
+          "Mengonfirmasi pesanan, alamat, dan total tagihan",
+          "Menunggu pembeli membayar di muka",
+          "Menghapus nomor telepon dari resi",
+          "Menaikkan harga tanpa pemberitahuan"
+        ],
+        "jawab": 0,
+        "bahas": "Konfirmasi dan data lengkap membantu menekan paket gagal kirim."
+      },
+      {
+        "q": "Bagaimana cara mencocokkan uang COD yang disarankan?",
+        "opsi": [
+          "Cukup melihat total harian",
+          "Menunggu keluhan pembeli",
+          "Menghitung jumlah karton",
+          "Mencocokkan per nomor resi"
+        ],
+        "jawab": 3,
+        "bahas": "Pencocokan per resi memudahkan menemukan selisih."
+      },
+      {
+        "q": "Barang COD ternyata tidak sesuai. Menurut keterangan BPKN di artikel, ke mana komplain diajukan?",
+        "opsi": [
+          "Ke kurir di depan pintu",
+          "Ke penjual lewat fitur aplikasi",
+          "Ke tetangga penerima",
+          "Ke petugas gudang penerima"
+        ],
+        "jawab": 1,
+        "bahas": "Konsumen membayar dulu, lalu komplain ke penjual lewat fitur aplikasi."
+      }
+    ]
   }
 }
