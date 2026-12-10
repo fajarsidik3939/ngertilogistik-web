@@ -281,8 +281,8 @@
   },
   {
    "source": "/materi/l54-label-karton-yang-benar",
-   "destination": "/blog",
-   "permanent": false
+   "destination": "/blog/label-karton-gudang",
+   "permanent": true
   },
   {
    "source": "/materi/l55-analisis-abc",
