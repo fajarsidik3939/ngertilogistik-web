@@ -90,6 +90,7 @@ Tips singkat:
 | L54 | Label Karton Gudang: Isi Minimal, Contoh, dan Posisi Tempel | 2026-12-11 | [L54-label-karton-gudang.md](L54-label-karton-gudang.md) |
 | L55 | Analisis ABC Persediaan: Arti, Cara Menghitung, dan Contohnya | 2026-12-12 | [L55-analisis-abc-persediaan.md](L55-analisis-abc-persediaan.md) |
 | L56 | COD Adalah: Cara Kerja Bayar di Tempat dan Risikonya bagi Logistik | 2026-12-13 | [L56-cod-bayar-di-tempat.md](L56-cod-bayar-di-tempat.md) |
+| L57 | Backorder Adalah: Arti, Contoh, dan Cara Mengelolanya | 2026-12-14 | [L57-backorder-adalah.md](L57-backorder-adalah.md) |
 
 Catatan: L01 sampai L20 tayang di tanggal yang sama (2026-11-02). Jangan posting semuanya sekaligus. Jadwalkan satu artikel per hari (atau satu sampai dua per hari) dan hitung urutan H, H+1, dan seterusnya dari hari kamu mulai mempromosikan artikel itu.
 

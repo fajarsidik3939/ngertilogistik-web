@@ -3414,5 +3414,66 @@
         "bahas": "Konsumen membayar dulu, lalu komplain ke penjual lewat fitur aplikasi."
       }
     ]
+  },
+  "L57": {
+    "slug": "backorder-adalah",
+    "judul": "Backorder Adalah: Arti, Contoh, dan Cara Mengelolanya",
+    "soal": [
+      {
+        "q": "Apa pengertian backorder menurut artikel?",
+        "opsi": [
+          "Pesanan yang sudah diterima tetapi belum bisa dikirim karena stok kosong atau kurang",
+          "Pesanan yang dibatalkan karena barang tidak diproduksi lagi",
+          "Barang yang dikembalikan pembeli ke gudang",
+          "Barang yang ditawarkan sebelum tersedia"
+        ],
+        "jawab": 0,
+        "bahas": "Backorder tetap dicatat dan dipenuhi setelah barang tersedia lagi. Pesanan tidak otomatis batal."
+      },
+      {
+        "q": "Pada contoh, toko memesan 100 karton dan stok siap kirim 60 karton. Berapa yang masuk daftar backorder?",
+        "opsi": [
+          "100 karton",
+          "60 karton",
+          "40 karton",
+          "160 karton"
+        ],
+        "jawab": 2,
+        "bahas": "60 karton dikirim sekarang, sisanya 40 karton masuk daftar backorder. Angka ini ilustrasi."
+      },
+      {
+        "q": "Apa perbedaan utama pre-order dengan backorder?",
+        "opsi": [
+          "Pre-order selalu lebih cepat sampai",
+          "Pada pre-order pembeli tahu sejak awal harus menunggu",
+          "Backorder hanya terjadi di toko fisik",
+          "Pre-order tidak perlu dicatat"
+        ],
+        "jawab": 1,
+        "bahas": "Pre-order sejak awal ditawarkan sebelum barang tersedia, sedangkan pembeli backorder sering mengira barang langsung dikirim."
+      },
+      {
+        "q": "Sistem menunjukkan barang ada, tetapi di rak jumlahnya kurang. Apa yang disarankan artikel?",
+        "opsi": [
+          "Selalu menambah pembelian",
+          "Menutup toko sementara",
+          "Menjanjikan tanggal secepat mungkin",
+          "Memperbaiki pencatatan atau penanganan barang"
+        ],
+        "jawab": 3,
+        "bahas": "Menambah pembelian tidak menyelesaikan masalah bila akarnya ada pada pencatatan atau penanganan barang."
+      },
+      {
+        "q": "Apa yang dilakukan bila perkiraan tanggal barang tersedia belum ada?",
+        "opsi": [
+          "Katakan apa adanya dan sebutkan kapan akan memberi kabar lagi",
+          "Beri tanggal kira-kira tanpa dasar",
+          "Tunggu sampai pembeli bertanya",
+          "Kirim barang lain tanpa bertanya"
+        ],
+        "jawab": 0,
+        "bahas": "Artikel menyarankan jujur dan menyebutkan kapan kabar berikutnya akan diberikan."
+      }
+    ]
   }
 }

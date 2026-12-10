@@ -87,6 +87,15 @@
     "artikel": "L30"
   },
   {
+    "istilah": "Backorder",
+    "alias": [
+      "back order",
+      "pesanan tertunda"
+    ],
+    "arti": "Pesanan yang sudah diterima tetapi belum bisa dipenuhi karena stok kosong atau kurang, dan akan dikirim setelah barang tersedia.",
+    "artikel": "L57"
+  },
+  {
     "istilah": "Bahan pengisi",
     "alias": [
       "void fill",
@@ -876,6 +885,15 @@
     ],
     "arti": "Proof of delivery, bukti serah terima bahwa barang sudah diterima penerima yang dituju. Memuat antara lain penerima, tanggal dan waktu, lokasi, serta kondisi barang, bisa berupa tanda tangan atau foto.",
     "artikel": "L31"
+  },
+  {
+    "istilah": "Pre-order",
+    "alias": [
+      "preorder",
+      "pesan di muka"
+    ],
+    "arti": "Penjualan barang sebelum barangnya tersedia, sehingga pembeli sejak awal tahu harus menunggu.",
+    "artikel": "L57"
   },
   {
     "istilah": "Premi",
