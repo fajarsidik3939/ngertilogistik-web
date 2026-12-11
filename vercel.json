@@ -286,8 +286,8 @@
   },
   {
    "source": "/materi/l55-analisis-abc",
-   "destination": "/blog",
-   "permanent": false
+   "destination": "/blog/analisis-abc-persediaan",
+   "permanent": true
   },
   {
    "source": "/materi/l56-cod-dari-sisi-logistik",
