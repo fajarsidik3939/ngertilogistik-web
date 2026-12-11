@@ -3475,5 +3475,66 @@
         "bahas": "Artikel menyarankan jujur dan menyebutkan kapan kabar berikutnya akan diberikan."
       }
     ]
+  },
+  "L58": {
+    "slug": "cara-komplain-ekspedisi",
+    "judul": "Cara Komplain ke Ekspedisi yang Efektif Saat Paket Telat atau Bermasalah",
+    "soal": [
+      {
+        "q": "Apa pola isi pesan komplain yang efektif menurut artikel?",
+        "opsi": [
+          "Identitas paket, janji yang dilanggar, kondisi sekarang, lalu permintaan",
+          "Hanya menulis bahwa paket belum sampai",
+          "Menyebut kesalahan petugas lebih dulu",
+          "Mengirim pesan singkat berulang kali"
+        ],
+        "jawab": 0,
+        "bahas": "Pesan yang rapi memuat resi, janji yang dilanggar, kondisi saat ini, dan permintaan yang jelas, sehingga petugas bisa langsung bertindak."
+      },
+      {
+        "q": "Mengapa komplain sebaiknya disampaikan secara tertulis?",
+        "opsi": [
+          "Supaya petugas lebih cepat menutup laporan",
+          "Supaya ada jejak yang bisa dirujuk saat eskalasi",
+          "Karena telepon tidak boleh dipakai",
+          "Supaya ganti rugi otomatis cair"
+        ],
+        "jawab": 1,
+        "bahas": "Catatan tertulis, nama petugas, dan nomor laporan menjadi bukti saat masalah perlu dieskalasi."
+      },
+      {
+        "q": "Menurut Permen Komdigi Nomor 8 Tahun 2025 Pasal 68, berapa lama batas tanggapan atas pengaduan?",
+        "opsi": [
+          "Paling lama 1 hari kerja sejak pengaduan diterima",
+          "Paling lama 7 hari kerja sejak paket hilang",
+          "Paling lama 30 hari kalender",
+          "Tidak ada batas sama sekali"
+        ],
+        "jawab": 0,
+        "bahas": "Satu hari kerja adalah batas tanggapan, yang berisi hasil pelacakan, keberadaan, dan kondisi kiriman. Itu bukan batas penyelesaian."
+      },
+      {
+        "q": "Urutan eskalasi yang benar bila komplain tidak ditanggapi adalah...",
+        "opsi": [
+          "Langsung ke jalur sengketa",
+          "Layanan pelanggan, minta eskalasi, ajukan klaim, lalu jalur sengketa",
+          "Klaim dulu, baru hubungi layanan pelanggan",
+          "Menunggu tanpa mencatat apa pun"
+        ],
+        "jawab": 1,
+        "bahas": "Naik bertahap: hubungi lagi dengan nomor laporan, minta eskalasi ke atasan atau bagian klaim, ajukan klaim, dan bila tidak sepakat tempuh jalur sengketa."
+      },
+      {
+        "q": "Pada paket yang diasuransikan, ganti rugi mengikuti apa?",
+        "opsi": [
+          "Selalu 10 kali biaya pengiriman",
+          "Pertanggungan dalam perjanjian asuransi",
+          "Harga barang menurut penjual",
+          "Keputusan pembeli"
+        ],
+        "jawab": 1,
+        "bahas": "Batas 10 kali biaya pengiriman berlaku kecuali kiriman diasuransikan, yang mengikuti pertanggungan dalam perjanjian asuransinya."
+      }
+    ]
   }
 }

@@ -91,6 +91,7 @@ Tips singkat:
 | L55 | Analisis ABC Persediaan: Arti, Cara Menghitung, dan Contohnya | 2026-12-12 | [L55-analisis-abc-persediaan.md](L55-analisis-abc-persediaan.md) |
 | L56 | COD Adalah: Cara Kerja Bayar di Tempat dan Risikonya bagi Logistik | 2026-12-13 | [L56-cod-bayar-di-tempat.md](L56-cod-bayar-di-tempat.md) |
 | L57 | Backorder Adalah: Arti, Contoh, dan Cara Mengelolanya | 2026-12-14 | [L57-backorder-adalah.md](L57-backorder-adalah.md) |
+| L58 | Cara Komplain ke Ekspedisi yang Efektif Saat Paket Telat atau Bermasalah | 2026-12-15 | [L58-cara-komplain-ekspedisi.md](L58-cara-komplain-ekspedisi.md) |
 
 Catatan: L01 sampai L20 tayang di tanggal yang sama (2026-11-02). Jangan posting semuanya sekaligus. Jadwalkan satu artikel per hari (atau satu sampai dua per hari) dan hitung urutan H, H+1, dan seterusnya dari hari kamu mulai mempromosikan artikel itu.
 

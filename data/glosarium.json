@@ -323,6 +323,15 @@
     "artikel": "L49"
   },
   {
+    "istilah": "Eskalasi komplain",
+    "alias": [
+      "eskalasi",
+      "eskalasi pengaduan"
+    ],
+    "arti": "Menaikkan komplain ke tingkat yang lebih tinggi, misalnya atasan atau bagian klaim, ketika penanganan awal tidak ada kemajuan.",
+    "artikel": "L58"
+  },
+  {
     "istilah": "EXW",
     "alias": [
       "Ex Works"
@@ -569,6 +578,14 @@
     ],
     "arti": "Angka terukur untuk menilai kinerja gudang, misalnya akurasi stok, ketepatan pesanan, waktu proses, dan produktivitas. Dipantau berkala untuk melihat bagian proses yang perlu diperbaiki.",
     "artikel": "L38"
+  },
+  {
+    "istilah": "Kronologi komplain",
+    "alias": [
+      "kronologi"
+    ],
+    "arti": "Rangkaian kejadian singkat dan berurutan yang disertakan dalam komplain: kapan dikirim, status terakhir, dan estimasi yang dijanjikan.",
+    "artikel": "L58"
   },
   {
     "istilah": "Kurir",
