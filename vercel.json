@@ -291,8 +291,8 @@
   },
   {
    "source": "/materi/l56-cod-dari-sisi-logistik",
-   "destination": "/blog",
-   "permanent": false
+   "destination": "/blog/cod-bayar-di-tempat",
+   "permanent": true
   },
   {
    "source": "/materi/l57-backorder",
