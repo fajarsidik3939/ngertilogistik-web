@@ -15,6 +15,8 @@ import belajar
 SITE = "https://ngertilogistik.web.id"
 NAME = "Ngerti Logistik"
 TIKTOK = "https://www.tiktok.com/@ngertilogistik"
+INSTAGRAM = "https://www.instagram.com/ngertilogistik.web.id/"
+FACEBOOK = "https://www.facebook.com/ngertilogistik.web.id"
 BASE = "/blog"            # awalan URL artikel
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "public")
@@ -162,7 +164,7 @@ def foot():
 <p>Blog edukasi logistik berbahasa Indonesia. Gudang, pengiriman, dan supply chain dijelaskan dengan bahasa sehari-hari. Gratis, tanpa iklan.</p></div>
 <div class="foot-links"><b>Kategori</b>{cats}</div>
 <div class="foot-links"><b>Belajar &amp; alat</b><a href="/belajar">Jalur belajar</a><a href="/kuis">Kuis</a><a href="/glosarium">Glosarium</a><a href="/cheat-sheet">Cheat sheet</a><a href="/karier">Karier</a><a href="/produk">Produk premium</a><a href="/template">Template Excel</a><a href="/kalkulator-logistik">Kalkulator logistik</a><a href="/kalkulator-kubikasi">Kalkulator kubikasi</a></div>
-<div class="foot-links"><b>Ngerti Logistik</b><a href="/tentang">Tentang</a><a href="/penulis/{AUTHOR['slug']}">Penulis</a><a href="/feed.xml">RSS</a><a href="{TIKTOK}" target="_blank" rel="noopener">TikTok @ngertilogistik</a></div>
+<div class="foot-links"><b>Ngerti Logistik</b><a href="/tentang">Tentang</a><a href="/penulis/{AUTHOR['slug']}">Penulis</a><a href="/feed.xml">RSS</a><a href="{TIKTOK}" target="_blank" rel="noopener">TikTok</a><a href="{INSTAGRAM}" target="_blank" rel="noopener">Instagram</a><a href="{FACEBOOK}" target="_blank" rel="noopener">Facebook</a></div>
 </div><div class="wrap fine">© {datetime.date.today().year} {NAME}. Angka yang ditandai CONTOH adalah ilustrasi, bukan data nyata. Fakta lain disertai sumber di akhir artikel.</div></footer>
 </body></html>"""
 
@@ -189,7 +191,7 @@ def ld(obj): return f'<script type="application/ld+json">{json.dumps(obj, ensure
 
 ORG = {"@type": "Organization", "@id": f"{SITE}/#org", "name": NAME, "url": SITE,
        "logo": {"@type": "ImageObject", "url": f"{SITE}/img/logo-256.png", "width": 256, "height": 256},
-       "sameAs": [TIKTOK]}
+       "sameAs": [TIKTOK, INSTAGRAM, FACEBOOK]}
 PERSON = {"@type": "Person", "@id": f"{SITE}/penulis/{AUTHOR['slug']}#person", "name": AUTHOR["nama"],
           "jobTitle": AUTHOR["peran"], "url": f"{SITE}/penulis/{AUTHOR['slug']}", "description": AUTHOR["bio"]}
 
