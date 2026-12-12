@@ -17,6 +17,9 @@ NAME = "Ngerti Logistik"
 TIKTOK = "https://www.tiktok.com/@ngertilogistik"
 INSTAGRAM = "https://www.instagram.com/ngertilogistik.web.id/"
 FACEBOOK = "https://www.facebook.com/ngertilogistik.web.id"
+SOSMED_LIST = [("TikTok", TIKTOK), ("Instagram", INSTAGRAM), ("Facebook", FACEBOOK)]
+SOSMED = "".join(f'<a href="{u}" target="_blank" rel="noopener">{n}</a>' for n, u in SOSMED_LIST)
+SOSMED_BTN = "".join(f'<a class="btn" style="margin:0" href="{u}" target="_blank" rel="noopener">{n}</a>' for n, u in SOSMED_LIST)
 BASE = "/blog"            # awalan URL artikel
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "public")
@@ -155,7 +158,7 @@ def nav():
 <a class="brand" href="/"><img src="/img/logo-256.png" alt="" width="34" height="34"><span>Ngerti <b>Logistik</b></span></a>
 <nav aria-label="Utama"><a href="{BASE or '/'}">Artikel</a><details class="dd dd-d"><summary>Kategori</summary><div>{cats}</div></details><details class="dd dd-d"><summary>Belajar</summary><div>{bl}</div></details><details class="dd dd-d"><summary>Alat</summary><div>{al}</div></details><a href="/tentang">Tentang</a>
 <details class="dd dd-m"><summary>Menu</summary><div><a href="{BASE or '/'}">Semua artikel</a>{bl}{al}<a href="/tentang">Tentang</a></div></details>
-<a class="btn-sm" href="{TIKTOK}" target="_blank" rel="noopener">Follow</a></nav></div></header>"""
+<details class="dd"><summary class="btn-sm">Follow</summary><div style="right:0;min-width:180px">{SOSMED}</div></details></nav></div></header>"""
 
 def foot():
     cats = "".join(f'<a href="/kategori/{k}">{esc(v["nama"])}</a>' for k, v in KATEGORI.items())
@@ -170,7 +173,7 @@ def foot():
 
 CTA = f"""<section class="cta"><div class="wrap cta-in"><div>
 <h2>Mau belajar logistik <em>lebih dalam?</em></h2><p>Follow Ngerti Logistik di TikTok, Instagram Reels, dan Facebook Reels. Penjelasan singkat setiap minggu.</p></div>
-<a class="btn" href="{TIKTOK}" target="_blank" rel="noopener">Follow @ngertilogistik</a></div></section>"""
+<div style="display:flex;flex-wrap:wrap;gap:10px;flex-shrink:0;max-width:100%">{SOSMED_BTN}</div></div></section>"""
 
 def share(path, title, where):
     """Tombol bagikan ke media sosial (tanpa skrip pihak ketiga)."""
