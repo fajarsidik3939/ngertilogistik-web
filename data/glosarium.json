@@ -173,6 +173,24 @@
     "artikel": "L06"
   },
   {
+    "istilah": "Biaya modal",
+    "alias": [
+      "capital cost"
+    ],
+    "arti": "Dana yang tertanam dalam persediaan, termasuk bunga dan peluang yang hilang. Disebut sebagai salah satu komponen terbesar biaya penyimpanan.",
+    "artikel": "L59"
+  },
+  {
+    "istilah": "Biaya penyimpanan",
+    "alias": [
+      "carrying cost",
+      "holding cost",
+      "biaya simpan"
+    ],
+    "arti": "Biaya yang timbul selama persediaan disimpan, meliputi biaya modal, ruang, tenaga dan penanganan, asuransi dan pajak, serta risiko rusak, usang, atau hilang.",
+    "artikel": "L59"
+  },
+  {
     "istilah": "Bin location",
     "alias": [
       "kode lokasi",

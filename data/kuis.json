@@ -3536,5 +3536,66 @@
         "bahas": "Batas 10 kali biaya pengiriman berlaku kecuali kiriman diasuransikan, yang mengikuti pertanggungan dalam perjanjian asuransinya."
       }
     ]
+  },
+  "L59": {
+    "slug": "barang-tidak-laku-di-gudang",
+    "judul": "Barang Tidak Laku Dibiarkan di Gudang? Ini Biaya yang Diam-Diam Berjalan",
+    "soal": [
+      {
+        "q": "Apa anggapan keliru tentang barang tidak laku di gudang?",
+        "opsi": [
+          "Barang diam tidak menimbulkan biaya apa pun",
+          "Barang diam tetap menimbulkan biaya penyimpanan",
+          "Barang diam harus segera dibuang",
+          "Barang diam hanya terjadi di gudang besar"
+        ],
+        "jawab": 0,
+        "bahas": "Anggapan 'taruh saja di pojok, masalah selesai' keliru. Modal, ruang, tenaga, dan risiko rusak tetap berjalan selama barang masih tersimpan."
+      },
+      {
+        "q": "Komponen biaya penyimpanan mana yang disebut sebagai salah satu bagian terbesar?",
+        "opsi": [
+          "Biaya kardus",
+          "Biaya label",
+          "Biaya modal",
+          "Biaya parkir"
+        ],
+        "jawab": 2,
+        "bahas": "Dana yang tertanam di stok (biaya modal) disebut sumber-sumber sebagai salah satu komponen terbesar biaya penyimpanan."
+      },
+      {
+        "q": "Bagaimana rumus biaya penyimpanan dalam persen?",
+        "opsi": [
+          "Nilai persediaan dikali jumlah rak",
+          "Total biaya penyimpanan dibagi nilai persediaan rata-rata, dikali 100%",
+          "Total penjualan dibagi jumlah barang",
+          "Nilai persediaan akhir dikurangi awal"
+        ],
+        "jawab": 1,
+        "bahas": "Biaya penyimpanan (%) = total biaya penyimpanan dibagi nilai persediaan rata-rata, dikali 100%."
+      },
+      {
+        "q": "Dalam contoh fiktif di artikel, nilai persediaan rata-rata Rp500 juta dan total biaya penyimpanan Rp125 juta. Berapa biaya penyimpanannya?",
+        "opsi": [
+          "12,5%",
+          "20%",
+          "25%",
+          "40%"
+        ],
+        "jawab": 2,
+        "bahas": "125 dibagi 500 dikali 100% sama dengan 25%. Angka ini hanya contoh untuk menunjukkan cara menghitung."
+      },
+      {
+        "q": "Langkah mana yang tepat sebelum memberi diskon besar pada barang diam?",
+        "opsi": [
+          "Langsung turunkan harga serendah mungkin",
+          "Hitung dulu supaya diskon tidak menimbulkan kerugian lebih besar",
+          "Pindahkan barang ke rak paling atas",
+          "Tambah pembelian barang yang sama"
+        ],
+        "jawab": 1,
+        "bahas": "Potongan harga yang terlalu dalam bisa membuat kerugian lebih besar daripada yang ingin dihindari, jadi hitung dulu."
+      }
+    ]
   }
 }
