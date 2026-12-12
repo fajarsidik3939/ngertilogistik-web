@@ -17,9 +17,18 @@ NAME = "Ngerti Logistik"
 TIKTOK = "https://www.tiktok.com/@ngertilogistik"
 INSTAGRAM = "https://www.instagram.com/ngertilogistik.web.id/"
 FACEBOOK = "https://www.facebook.com/ngertilogistik.web.id"
-SOSMED_LIST = [("TikTok", TIKTOK), ("Instagram", INSTAGRAM), ("Facebook", FACEBOOK)]
-SOSMED = "".join(f'<a href="{u}" target="_blank" rel="noopener">{n}</a>' for n, u in SOSMED_LIST)
-SOSMED_BTN = "".join(f'<a class="btn" style="margin:0" href="{u}" target="_blank" rel="noopener">{n}</a>' for n, u in SOSMED_LIST)
+SOSMED_LIST = [("TikTok", TIKTOK, "tiktok"), ("Instagram", INSTAGRAM, "instagram"), ("Facebook", FACEBOOK, "facebook")]
+
+def ikon(nama, ukuran=18, jarak=8):
+    """Ikon media sosial dari public/img/sosmed (Simple Icons, CC0), mengikuti warna teks."""
+    svg = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "public", "img", "sosmed", nama + ".svg")).read()
+    d = re.search(r' d="([^"]+)"', svg).group(1)
+    gaya = f"vertical-align:-3px;margin-right:{jarak}px;flex-shrink:0"
+    return f'<svg viewBox="0 0 24 24" width="{ukuran}" height="{ukuran}" fill="currentColor" aria-hidden="true" style="{gaya}"><path d="{d}"/></svg>'
+
+SOSMED = "".join(f'<a href="{u}" target="_blank" rel="noopener" style="display:flex;align-items:center">{ikon(k)}{n}</a>' for n, u, k in SOSMED_LIST)
+SOSMED_FOOT = "".join(f'<a href="{u}" target="_blank" rel="noopener">{ikon(k, 16)}{n}</a>' for n, u, k in SOSMED_LIST)
+SOSMED_BTN = "".join(f'<a class="btn" style="margin:0" href="{u}" target="_blank" rel="noopener">{ikon(k, 18, 0)}{n}</a>' for n, u, k in SOSMED_LIST)
 BASE = "/blog"            # awalan URL artikel
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "public")
@@ -167,7 +176,7 @@ def foot():
 <p>Blog edukasi logistik berbahasa Indonesia. Gudang, pengiriman, dan supply chain dijelaskan dengan bahasa sehari-hari. Gratis, tanpa iklan.</p></div>
 <div class="foot-links"><b>Kategori</b>{cats}</div>
 <div class="foot-links"><b>Belajar &amp; alat</b><a href="/belajar">Jalur belajar</a><a href="/kuis">Kuis</a><a href="/glosarium">Glosarium</a><a href="/cheat-sheet">Cheat sheet</a><a href="/karier">Karier</a><a href="/produk">Produk premium</a><a href="/template">Template Excel</a><a href="/kalkulator-logistik">Kalkulator logistik</a><a href="/kalkulator-kubikasi">Kalkulator kubikasi</a></div>
-<div class="foot-links"><b>Ngerti Logistik</b><a href="/tentang">Tentang</a><a href="/penulis/{AUTHOR['slug']}">Penulis</a><a href="/feed.xml">RSS</a><a href="{TIKTOK}" target="_blank" rel="noopener">TikTok</a><a href="{INSTAGRAM}" target="_blank" rel="noopener">Instagram</a><a href="{FACEBOOK}" target="_blank" rel="noopener">Facebook</a></div>
+<div class="foot-links"><b>Ngerti Logistik</b><a href="/tentang">Tentang</a><a href="/penulis/{AUTHOR['slug']}">Penulis</a><a href="/feed.xml">RSS</a>{SOSMED_FOOT}</div>
 </div><div class="wrap fine">© {datetime.date.today().year} {NAME}. Angka yang ditandai CONTOH adalah ilustrasi, bukan data nyata. Fakta lain disertai sumber di akhir artikel.</div></footer>
 </body></html>"""
 
