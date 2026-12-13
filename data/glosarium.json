@@ -589,6 +589,17 @@
     "artikel": "L32"
   },
   {
+    "istilah": "Kontainer 20 feet dan 40 feet",
+    "alias": [
+      "kontainer 20 kaki",
+      "kontainer 40 kaki",
+      "container 20 feet",
+      "container 40 feet"
+    ],
+    "arti": "Dua ukuran kontainer standar yang paling umum. Panjangnya sekitar 6 meter dan 12 meter, dengan lebar dan tinggi yang sama. Volume 40 feet sekitar dua kali 20 feet, tetapi batas berat muatannya hampir sama.",
+    "artikel": "L60"
+  },
+  {
     "istilah": "KPI gudang",
     "alias": [
       "key performance indicator gudang",
@@ -719,6 +730,15 @@
     ],
     "arti": "Jenis angkutan barang: darat (truk dan kereta api), laut, atau udara. Pilihannya ditentukan oleh kecepatan, ukuran dan berat barang, serta biaya yang masuk akal.",
     "artikel": "L12"
+  },
+  {
+    "istilah": "Muatan maksimum (payload)",
+    "alias": [
+      "payload kontainer",
+      "berat muatan maksimum"
+    ],
+    "arti": "Berat barang terbesar yang boleh dimuat ke dalam kontainer, yaitu berat kotor maksimum dikurangi berat kontainer kosong.",
+    "artikel": "L60"
   },
   {
     "istilah": "Multimoda",
@@ -1171,6 +1191,15 @@
     "alias": [],
     "arti": "Tanda kemasan atau kiriman pernah dibuka atau diubah. Termasuk hal yang diperiksa saat penerimaan barang.",
     "artikel": "L08"
+  },
+  {
+    "istilah": "Tare",
+    "alias": [
+      "tare weight",
+      "berat kontainer kosong"
+    ],
+    "arti": "Berat kontainer kosong tanpa muatan. Angkanya berbeda antar ukuran, model, dan produsen kontainer.",
+    "artikel": "L60"
   },
   {
     "istilah": "Three-way match",

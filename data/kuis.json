@@ -3597,5 +3597,66 @@
         "bahas": "Potongan harga yang terlalu dalam bisa membuat kerugian lebih besar daripada yang ingin dihindari, jadi hitung dulu."
       }
     ]
+  },
+  "L60": {
+    "slug": "kontainer-20-vs-40-feet",
+    "judul": "Kontainer 20 Feet vs 40 Feet: Ukuran, Kapasitas, dan Cara Memilihnya",
+    "soal": [
+      {
+        "q": "Apa perbedaan utama ukuran kontainer 20 feet dan 40 feet standar menurut artikel?",
+        "opsi": [
+          "Panjangnya berbeda, sedangkan lebar dan tinggi standarnya sama",
+          "Lebarnya berbeda, panjang dan tingginya sama",
+          "Tingginya berbeda, panjang dan lebarnya sama",
+          "Semua ukurannya berbeda"
+        ],
+        "jawab": 0,
+        "bahas": "Pada ukuran standar, hanya panjangnya yang berbeda: sekitar 6 meter untuk 20 feet dan sekitar 12 meter untuk 40 feet."
+      },
+      {
+        "q": "Bagaimana perbandingan volume dan batas berat muatan kontainer 40 feet terhadap 20 feet?",
+        "opsi": [
+          "Volume dua kali lipat dan batas berat juga dua kali lipat",
+          "Volume sekitar dua kali lipat, batas berat muatan hampir sama",
+          "Volume sama, batas berat dua kali lipat",
+          "Volume dan batas berat sama persis"
+        ],
+        "jawab": 1,
+        "bahas": "Pada angka acuan, volume 67,6 m³ berbanding 33,2 m³, sedangkan muatan maksimum 27.060 kg berbanding 28.280 kg."
+      },
+      {
+        "q": "Mengapa muatan maksimum 40 feet tidak lebih besar dari 20 feet?",
+        "opsi": [
+          "Karena kontainer 40 feet tidak boleh terisi penuh",
+          "Karena berat kotor maksimumnya sama, sedangkan kontainer 40 feet lebih berat saat kosong",
+          "Karena kontainer 40 feet lebih sempit",
+          "Karena pelayaran membatasi jumlah barang"
+        ],
+        "jawab": 1,
+        "bahas": "Berat kotor maksimum keduanya 30.480 kg. Berat kosong 40 feet lebih besar, sehingga sisa untuk muatan berkurang."
+      },
+      {
+        "q": "Barang jenis apa yang biasanya lebih cocok di kontainer 20 feet?",
+        "opsi": [
+          "Furnitur rakitan yang ringan",
+          "Barang berat dan padat seperti keramik",
+          "Kemasan besar berisi udara",
+          "Barang yang tidak punya berat"
+        ],
+        "jawab": 1,
+        "bahas": "Barang berat dan padat menghabiskan batas berat lebih dulu, jadi kontainer yang lebih besar tidak menambah muatan berarti."
+      },
+      {
+        "q": "Pada contoh 120 kursi (total 60 m³ dan 1.200 kg), mengapa 40 feet lebih masuk akal?",
+        "opsi": [
+          "Karena beratnya melewati batas 20 feet",
+          "Karena volumenya melewati kapasitas 20 feet tetapi masih di dalam kapasitas 40 feet",
+          "Karena kursi tidak boleh di kontainer 20 feet",
+          "Karena 40 feet selalu lebih murah"
+        ],
+        "jawab": 1,
+        "bahas": "Volume 60 m³ melebihi 33,2 m³ tetapi masih di bawah 67,6 m³. Berat 1.200 kg jauh dari batas. Angka ini ilustrasi."
+      }
+    ]
   }
 }

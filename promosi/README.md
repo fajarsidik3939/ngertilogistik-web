@@ -93,6 +93,7 @@ Tips singkat:
 | L57 | Backorder Adalah: Arti, Contoh, dan Cara Mengelolanya | 2026-12-14 | [L57-backorder-adalah.md](L57-backorder-adalah.md) |
 | L58 | Cara Komplain ke Ekspedisi yang Efektif Saat Paket Telat atau Bermasalah | 2026-12-15 | [L58-cara-komplain-ekspedisi.md](L58-cara-komplain-ekspedisi.md) |
 | L59 | Barang Tidak Laku Dibiarkan di Gudang? Ini Biaya yang Diam-Diam Berjalan | 2026-12-16 | [L59-barang-tidak-laku-di-gudang.md](L59-barang-tidak-laku-di-gudang.md) |
+| L60 | Kontainer 20 Feet vs 40 Feet: Ukuran, Kapasitas, dan Cara Memilihnya | 2026-12-17 | [L60-kontainer-20-vs-40-feet.md](L60-kontainer-20-vs-40-feet.md) |
 
 Catatan: L01 sampai L20 tayang di tanggal yang sama (2026-11-02). Jangan posting semuanya sekaligus. Jadwalkan satu artikel per hari (atau satu sampai dua per hari) dan hitung urutan H, H+1, dan seterusnya dari hari kamu mulai mempromosikan artikel itu.
 
