@@ -296,8 +296,8 @@
   },
   {
    "source": "/materi/l57-backorder",
-   "destination": "/blog",
-   "permanent": false
+   "destination": "/blog/backorder-adalah",
+   "permanent": true
   },
   {
    "source": "/materi/l58-komunikasi-dengan-ekspedisi",
