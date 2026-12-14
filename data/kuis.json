@@ -3658,5 +3658,66 @@
         "bahas": "Volume 60 m³ melebihi 33,2 m³ tetapi masih di bawah 67,6 m³. Berat 1.200 kg jauh dari batas. Angka ini ilustrasi."
       }
     ]
+  },
+  "L61": {
+    "slug": "supply-chain-disruption",
+    "judul": "Supply Chain Disruption: Arti, Penyebab, dan Cara Bisnis Bersiap",
+    "soal": [
+      {
+        "q": "Apa yang dimaksud supply chain disruption menurut artikel?",
+        "opsi": [
+          "Kejadian yang menghambat aliran barang, bahan, atau jasa dalam rantai pasok",
+          "Kenaikan harga barang yang terjadi setiap tahun",
+          "Proses menambah jumlah pemasok",
+          "Pergantian sistem pencatatan stok"
+        ],
+        "jawab": 0,
+        "bahas": "Gangguan rantai pasok adalah kejadian, atau rangkaian kejadian, yang menghambat aliran material, jasa, atau barang yang dibutuhkan bisnis."
+      },
+      {
+        "q": "Mana yang termasuk penyebab gangguan dari dalam bisnis?",
+        "opsi": [
+          "Lonjakan permintaan konsumen yang mendadak",
+          "Perubahan kebijakan perdagangan",
+          "Peramalan dan perencanaan yang keliru",
+          "Kelangkaan energi secara tiba-tiba"
+        ],
+        "jawab": 2,
+        "bahas": "Peramalan keliru, mesin rusak, logistik belum optimal, dan komunikasi pemasok yang buruk adalah penyebab dari dalam. Tiga pilihan lain berasal dari luar bisnis."
+      },
+      {
+        "q": "Apa pelajaran dari kandasnya kapal di Terusan Suez pada Maret 2021?",
+        "opsi": [
+          "Gangguan hanya memengaruhi kapal yang kandas",
+          "Satu titik sempit di jalur perdagangan bisa mengganggu jadwal pelayaran dan pelabuhan",
+          "Jalur laut selalu lebih berisiko daripada jalur darat",
+          "Gangguan selalu selesai dalam satu hari"
+        ],
+        "jawab": 1,
+        "bahas": "Kapal tertahan enam hari dan menghalangi ratusan kapal, sehingga jadwal pelabuhan dan pelayaran bergeser."
+      },
+      {
+        "q": "Pada contoh pabrik fiktif, stok bahan cukup 10 hari dan kiriman baru tiba 14 hari lagi. Berapa hari produksi berhenti?",
+        "opsi": [
+          "10 hari",
+          "14 hari",
+          "24 hari",
+          "4 hari"
+        ],
+        "jawab": 3,
+        "bahas": "Selisihnya 14 - 10 = 4 hari. Angka ini hanya ilustrasi."
+      },
+      {
+        "q": "Pernyataan mana yang paling sesuai dengan pesan artikel?",
+        "opsi": [
+          "Rantai pasok yang kuat adalah yang tidak pernah terganggu",
+          "Satu pemasok sudah cukup jika selama ini lancar",
+          "Persediaan sebaiknya dihitung dari data dan dilengkapi pemasok serta rute alternatif",
+          "Gangguan hanya perlu dipikirkan setelah terjadi"
+        ],
+        "jawab": 2,
+        "bahas": "Persiapan umum meliputi pemasok alternatif, persediaan yang dioptimalkan, rute pengganti, dan pemantauan, supaya bisnis cepat pulih."
+      }
+    ]
   }
 }

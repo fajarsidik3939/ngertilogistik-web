@@ -572,6 +572,14 @@
     "artikel": "L52"
   },
   {
+    "istilah": "Ketahanan rantai pasok",
+    "alias": [
+      "supply chain resilience"
+    ],
+    "arti": "Kemampuan rantai pasok untuk bertahan dan pulih dengan cepat saat terjadi gangguan, misalnya lewat pemasok alternatif, persediaan yang dihitung dari data, dan rute pengganti.",
+    "artikel": "L61"
+  },
+  {
     "istilah": "KKNI",
     "alias": [
       "Kerangka Kualifikasi Nasional Indonesia"
@@ -1179,6 +1187,15 @@
     ],
     "arti": "Seluruh rantai dari bahan baku, pabrik, distributor, sampai pembeli, termasuk pengadaan, produksi, logistik, dan kerja sama antarperusahaan. Logistik adalah salah satu bagian di dalamnya.",
     "artikel": "L02"
+  },
+  {
+    "istilah": "Supply chain disruption",
+    "alias": [
+      "gangguan rantai pasok",
+      "disrupsi rantai pasok"
+    ],
+    "arti": "Kejadian, atau rangkaian kejadian, yang menghambat aliran barang, bahan, atau jasa dalam rantai pasok. Gangguan di satu titik bisa merambat ke titik lain.",
+    "artikel": "L61"
   },
   {
     "istilah": "Surat jalan",
