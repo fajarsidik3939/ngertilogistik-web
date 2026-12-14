@@ -301,8 +301,8 @@
   },
   {
    "source": "/materi/l58-komunikasi-dengan-ekspedisi",
-   "destination": "/blog",
-   "permanent": false
+   "destination": "/blog/cara-komplain-ekspedisi",
+   "permanent": true
   },
   {
    "source": "/materi/l59-salah-kaprah-barang-lambat-laku-dibiarkan-saja",
