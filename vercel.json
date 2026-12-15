@@ -306,8 +306,8 @@
   },
   {
    "source": "/materi/l59-salah-kaprah-barang-lambat-laku-dibiarkan-saja",
-   "destination": "/blog",
-   "permanent": false
+   "destination": "/blog/barang-tidak-laku-di-gudang",
+   "permanent": true
   },
   {
    "source": "/materi/l60-kontainer-20-kaki-vs-40-kaki",
