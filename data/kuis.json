@@ -3719,5 +3719,66 @@
         "bahas": "Persiapan umum meliputi pemasok alternatif, persediaan yang dioptimalkan, rute pengganti, dan pemantauan, supaya bisnis cepat pulih."
       }
     ]
+  },
+  "L62": {
+    "slug": "persiapan-gudang-harbolnas",
+    "judul": "Persiapan Gudang Menjelang Harbolnas: Stok, Orang, Slot, Packing, dan Kurir",
+    "soal": [
+      {
+        "q": "Lima hal utama yang disiapkan gudang menjelang Harbolnas adalah?",
+        "opsi": [
+          "Stok, orang, tata letak, bahan packing, dan jadwal kurir",
+          "Diskon, iklan, foto produk, katalog, dan harga",
+          "Sewa gedung, pajak, asuransi, audit, dan laporan",
+          "Seragam, spanduk, hadiah, voucher, dan musik"
+        ],
+        "jawab": 0,
+        "bahas": "Persiapan gudang berpusat pada stok, orang, tata letak, bahan packing, dan jadwal kurir."
+      },
+      {
+        "q": "Di mana barang promo sebaiknya ditempatkan?",
+        "opsi": [
+          "Di rak paling atas",
+          "Di rak paling ujung",
+          "Dekat area packing dan mudah dijangkau",
+          "Di area retur"
+        ],
+        "jawab": 2,
+        "bahas": "Barang yang paling sering diambil perlu mudah dijangkau dan dekat dengan area packing."
+      },
+      {
+        "q": "Perkiraan 360 pesanan per hari dan satu packer mampu 140 pesanan per hari. Berapa packer yang dibutuhkan pada contoh?",
+        "opsi": [
+          "2 orang",
+          "3 orang",
+          "5 orang",
+          "7 orang"
+        ],
+        "jawab": 1,
+        "bahas": "360 dibagi 140 sama dengan 2,57, lalu dibulatkan ke atas menjadi 3 orang. Angkanya fiktif."
+      },
+      {
+        "q": "Apa yang menentukan kapasitas gudang saat puncak?",
+        "opsi": [
+          "Jumlah meja yang tersedia",
+          "Luas gedung saja",
+          "Jumlah packer saja",
+          "Tahap yang paling lambat"
+        ],
+        "jawab": 3,
+        "bahas": "Menambah orang di satu tahap tidak membantu bila tahap lain yang menjadi hambatan."
+      },
+      {
+        "q": "Apa yang dilakukan setelah puncak selesai?",
+        "opsi": [
+          "Membuang catatan lama",
+          "Membandingkan perkiraan dengan pesanan nyata dan menangani retur",
+          "Menghentikan pengecekan stok",
+          "Mencampur barang retur dengan stok siap jual"
+        ],
+        "jawab": 1,
+        "bahas": "Evaluasi dan penanganan retur menjadi bahan persiapan puncak berikutnya."
+      }
+    ]
   }
 }

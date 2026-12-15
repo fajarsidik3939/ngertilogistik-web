@@ -483,6 +483,14 @@
     "artikel": "L26"
   },
   {
+    "istilah": "Harbolnas",
+    "alias": [
+      "hari belanja online nasional"
+    ],
+    "arti": "Hari Belanja Online Nasional, masa promo belanja daring yang pertama digelar pada 12 Desember 2012. Bagi gudang, ini masa puncak pesanan yang perlu disiapkan lebih awal.",
+    "artikel": "L62"
+  },
+  {
     "istilah": "Hub sortir",
     "alias": [
       "hub",
@@ -841,6 +849,14 @@
     "alias": [],
     "arti": "Rangka atau peti kayu yang dipasang di luar kemasan utama untuk menahan benturan dan tekanan tumpukan selama pengiriman. Tidak wajib untuk semua kiriman, dan menambah biaya serta berat dan ukuran yang ikut dihitung ongkir.",
     "artikel": "L24"
+  },
+  {
+    "istilah": "Peak season",
+    "alias": [
+      "musim puncak"
+    ],
+    "arti": "Masa ketika pesanan atau volume barang melonjak jauh di atas hari biasa, sehingga stok, tenaga, ruang, dan jadwal pengiriman perlu disiapkan khusus.",
+    "artikel": "L62"
   },
   {
     "istilah": "Pendekatan total biaya",
