@@ -311,8 +311,8 @@
   },
   {
    "source": "/materi/l60-kontainer-20-kaki-vs-40-kaki",
-   "destination": "/blog",
-   "permanent": false
+   "destination": "/blog/kontainer-20-vs-40-feet",
+   "permanent": true
   },
   {
    "source": "/materi/l61-supply-chain-disruption",
