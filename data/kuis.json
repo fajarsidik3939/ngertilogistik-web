@@ -3780,5 +3780,66 @@
         "bahas": "Evaluasi dan penanganan retur menjadi bahan persiapan puncak berikutnya."
       }
     ]
+  },
+  "L63": {
+    "slug": "cut-off-time-pengiriman",
+    "judul": "Cut-off Time Pengiriman: Kenapa Pesanan Anda Baru Dikirim Besok?",
+    "soal": [
+      {
+        "q": "Apa arti cut-off time pengiriman?",
+        "opsi": [
+          "Jam paket pasti tiba di pembeli",
+          "Jam toko berhenti menerima pembayaran selamanya",
+          "Batas jam pesanan masih diproses hari itu",
+          "Lama paket berada di perjalanan"
+        ],
+        "jawab": 2,
+        "bahas": "Cut-off adalah batas jam pesanan masih ikut proses hari itu."
+      },
+      {
+        "q": "Toko buka Senin sampai Jumat dengan cut-off 15.00. Pesanan Jumat pukul 16.00 diproses kapan?",
+        "opsi": [
+          "Hari Senin",
+          "Jumat malam",
+          "Hari Sabtu",
+          "Hari Minggu"
+        ],
+        "jawab": 0,
+        "bahas": "Pesanan lewat batas ikut hari kerja berikutnya, yaitu Senin."
+      },
+      {
+        "q": "Apa yang dijamin bila Anda memesan sebelum cut-off?",
+        "opsi": [
+          "Paket sampai hari itu",
+          "Pesanan masuk antrean proses hari itu",
+          "Ongkos kirim lebih murah",
+          "Waktu transit jadi lebih pendek"
+        ],
+        "jawab": 1,
+        "bahas": "Waktu sampai masih ditentukan waktu transit."
+      },
+      {
+        "q": "Dari mana sebaiknya penjual mulai menghitung cut-off?",
+        "opsi": [
+          "Dari jam toko lain",
+          "Dari jam buka toko",
+          "Dari jumlah produk di katalog",
+          "Dari jam serah paket paling akhir"
+        ],
+        "jawab": 3,
+        "bahas": "Hitung mundur dari jam penjemputan, lalu kurangi waktu kerja dan cadangan."
+      },
+      {
+        "q": "Penjemputan 17.00, waktu kerja 90 menit, cadangan 30 menit. Cut-off yang dihitung adalah?",
+        "opsi": [
+          "16.30",
+          "15.00",
+          "15.30",
+          "14.00"
+        ],
+        "jawab": 1,
+        "bahas": "17.00 dikurangi 120 menit adalah 15.00."
+      }
+    ]
   }
 }

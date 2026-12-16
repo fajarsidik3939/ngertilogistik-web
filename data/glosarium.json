@@ -263,6 +263,14 @@
     "artikel": "L51"
   },
   {
+    "istilah": "Cut-off time",
+    "alias": [
+      "batas jam pesanan"
+    ],
+    "arti": "Batas jam pesanan masih diproses pada hari itu. Pesanan yang masuk setelahnya ikut proses hari kerja berikutnya.",
+    "artikel": "L63"
+  },
+  {
     "istilah": "Cycle count",
     "alias": [
       "cycle counting",
@@ -1279,6 +1287,14 @@
     ],
     "arti": "Cek sederhana sebelum paket dikirim: paket diguncangkan pelan. Kalau terdengar atau terasa barang bergerak, celahnya belum terisi dan bahan pengisi perlu ditambah.",
     "artikel": "L26"
+  },
+  {
+    "istilah": "Waktu proses",
+    "alias": [
+      "waktu penyiapan pesanan"
+    ],
+    "arti": "Lama toko menyiapkan pesanan sampai diserahkan ke jasa kirim, terpisah dari waktu transit.",
+    "artikel": "L63"
   },
   {
     "istilah": "Wave picking",
