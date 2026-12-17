@@ -3841,5 +3841,66 @@
         "bahas": "17.00 dikurangi 120 menit adalah 15.00."
       }
     ]
+  },
+  "L64": {
+    "slug": "gudang-besar-efisien",
+    "judul": "Gudang Besar Pasti Efisien? Salah Kaprah yang Sering Mahal Akibatnya",
+    "soal": [
+      {
+        "q": "Luas gudang terutama menunjukkan apa?",
+        "opsi": [
+          "Daya tampung barang",
+          "Kecepatan menyiapkan pesanan",
+          "Akurasi stok",
+          "Jumlah pesanan per hari"
+        ],
+        "jawab": 0,
+        "bahas": "Luas menentukan berapa banyak barang yang muat. Efisiensi kerja ditentukan oleh tata letak dan proses."
+      },
+      {
+        "q": "Kenapa gudang luas bisa membuat kerja lebih lambat?",
+        "opsi": [
+          "Petugas jadi lebih jarang mengambil barang",
+          "Barang yang tersebar membuat petugas berjalan lebih jauh",
+          "Rak otomatis lebih cepat penuh",
+          "Label barang menjadi tidak terbaca"
+        ],
+        "jawab": 1,
+        "bahas": "Dalam picking manual, waktu tempuh bertambah seiring jarak tempuh."
+      },
+      {
+        "q": "Di mana sebaiknya barang yang paling sering diambil diletakkan?",
+        "opsi": [
+          "Di ujung gudang",
+          "Di lantai atas yang jarang dilewati",
+          "Di mana saja yang kosong",
+          "Dekat area kirim"
+        ],
+        "jawab": 3,
+        "bahas": "Barang laris dekat area kirim memperpendek jarak jalan petugas."
+      },
+      {
+        "q": "Apa langkah pertama yang disarankan sebelum menambah luas gudang?",
+        "opsi": [
+          "Menyewa gudang kedua",
+          "Mencari barang mati yang memakan tempat",
+          "Menambah jumlah rak baru",
+          "Menghentikan penerimaan barang"
+        ],
+        "jawab": 1,
+        "bahas": "Barang yang lama tidak bergerak memakan ruang tanpa menghasilkan, jadi dicari dan ditangani dulu."
+      },
+      {
+        "q": "Kapan penambahan luas gudang masuk akal?",
+        "opsi": [
+          "Saat gudang terlihat terlalu sepi",
+          "Saat pesaing menyewa gudang lebih besar",
+          "Saat stok yang dibutuhkan masih tidak muat setelah ruang dibereskan",
+          "Saat ada rak yang setengah kosong"
+        ],
+        "jawab": 2,
+        "bahas": "Perluasan punya dasar kuat setelah barang mati ditangani dan tata letak dirapikan."
+      }
+    ]
   }
 }

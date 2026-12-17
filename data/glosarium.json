@@ -1281,12 +1281,29 @@
     "artikel": "L13"
   },
   {
+    "istilah": "Travel time picking",
+    "alias": [
+      "waktu tempuh picking",
+      "waktu jalan picker"
+    ],
+    "arti": "Waktu yang dipakai petugas berjalan dalam satu tur picking, dari area kirim ke rak lalu kembali. Waktu ini bertambah seiring jarak tempuh, sehingga tata letak dan penempatan barang sangat memengaruhinya.",
+    "artikel": "L64"
+  },
+  {
     "istilah": "Uji guncang",
     "alias": [
       "shake test"
     ],
     "arti": "Cek sederhana sebelum paket dikirim: paket diguncangkan pelan. Kalau terdengar atau terasa barang bergerak, celahnya belum terisi dan bahan pengisi perlu ditambah.",
     "artikel": "L26"
+  },
+  {
+    "istilah": "Utilisasi ruang",
+    "alias": [
+      "pemakaian ruang gudang"
+    ],
+    "arti": "Seberapa baik ruang gudang dipakai untuk menyimpan barang. Pemakaian ruang yang tinggi belum tentu cepat, karena penempatan yang terlalu rapat atau acak bisa menambah jarak jalan petugas.",
+    "artikel": "L64"
   },
   {
     "istilah": "Waktu proses",
