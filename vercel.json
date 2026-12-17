@@ -316,8 +316,8 @@
   },
   {
    "source": "/materi/l61-supply-chain-disruption",
-   "destination": "/blog",
-   "permanent": false
+   "destination": "/blog/supply-chain-disruption",
+   "permanent": true
   },
   {
    "source": "/materi/l62-gudang-menjelang-harbolnas",
