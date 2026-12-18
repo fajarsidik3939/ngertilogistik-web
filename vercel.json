@@ -321,8 +321,8 @@
   },
   {
    "source": "/materi/l62-gudang-menjelang-harbolnas",
-   "destination": "/blog",
-   "permanent": false
+   "destination": "/blog/persiapan-gudang-harbolnas",
+   "permanent": true
   },
   {
    "source": "/materi/l63-cut-off-time-pengiriman",
