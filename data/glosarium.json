@@ -219,6 +219,14 @@
     "artikel": "L04"
   },
   {
+    "istilah": "Bullwhip effect",
+    "alias": [
+      "efek cambuk"
+    ],
+    "arti": "Kondisi saat perubahan kecil permintaan di toko berubah menjadi ayunan pesanan yang makin besar di hulu rantai pasok. Penyebabnya antara lain perkiraan yang terus diperbarui, pemesanan batch, perubahan harga, dan permainan jatah saat barang langka.",
+    "artikel": "L65"
+  },
+  {
     "istilah": "Chargeable weight",
     "alias": [
       "berat yang ditagih"
@@ -787,6 +795,14 @@
     ],
     "arti": "Nomor kiriman untuk melacak paket. Nomor ini dipakai kurir untuk menelusuri scan terakhir kalau paket lewat dari estimasi layanan.",
     "artikel": "L18"
+  },
+  {
+    "istilah": "Order batching",
+    "alias": [
+      "pemesanan batch"
+    ],
+    "arti": "Kebiasaan mengumpulkan kebutuhan lalu memesan sekaligus dalam jumlah besar, bukan memesan sedikit demi sedikit. Bagi pemasok, pesanan jadi datang bergelombang dan ikut memicu bullwhip effect.",
+    "artikel": "L65"
   },
   {
     "istilah": "Order fulfillment",

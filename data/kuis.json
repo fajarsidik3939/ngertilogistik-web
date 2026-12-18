@@ -3902,5 +3902,66 @@
         "bahas": "Perluasan punya dasar kuat setelah barang mati ditangani dan tata letak dirapikan."
       }
     ]
+  },
+  "L65": {
+    "slug": "bullwhip-effect",
+    "judul": "Bullwhip Effect Adalah Efek Cambuk di Rantai Pasok: Penyebab dan Cara Mengurangi",
+    "soal": [
+      {
+        "q": "Apa yang dimaksud bullwhip effect?",
+        "opsi": [
+          "Perubahan kecil permintaan di toko membesar menjadi ayunan pesanan di hulu",
+          "Barang rusak karena terguncang di perjalanan",
+          "Stok yang selalu habis di toko",
+          "Harga barang yang turun tiap minggu"
+        ],
+        "jawab": 0,
+        "bahas": "Bullwhip effect atau efek cambuk membuat pesanan di hulu rantai pasok jauh lebih bergejolak daripada penjualan sebenarnya."
+      },
+      {
+        "q": "Mana yang BUKAN salah satu dari empat penyebab bullwhip effect?",
+        "opsi": [
+          "Pemesanan dalam batch",
+          "Perubahan harga",
+          "Warna kemasan barang",
+          "Permainan jatah saat barang langka"
+        ],
+        "jawab": 2,
+        "bahas": "Empat penyebabnya: pembaruan perkiraan permintaan, pemesanan batch, perubahan harga, dan permainan jatah saat barang langka."
+      },
+      {
+        "q": "Dalam contoh artikel, penjualan toko naik dari 100 ke 110 unit. Berapa kenaikan permintaan sebenarnya?",
+        "opsi": [
+          "130 persen",
+          "25 persen",
+          "60 persen",
+          "10 persen"
+        ],
+        "jawab": 3,
+        "bahas": "Permintaan sebenarnya hanya naik 10 persen, sedangkan rencana produksi di pabrik tampak naik 130 persen. Itu angka contoh."
+      },
+      {
+        "q": "Apa dampak bullwhip effect yang disebut dalam artikel?",
+        "opsi": [
+          "Gudang selalu kosong",
+          "Kelebihan persediaan, kelebihan kapasitas, dan layanan pelanggan yang buruk",
+          "Biaya kirim otomatis turun",
+          "Lead time menjadi nol"
+        ],
+        "jawab": 1,
+        "bahas": "Ayunan pesanan menimbulkan kelebihan kapasitas, kelebihan persediaan, dan layanan pelanggan yang buruk."
+      },
+      {
+        "q": "Cara apa yang membantu mengurangi bullwhip effect?",
+        "opsi": [
+          "Memesan panik saat penjualan naik sedikit",
+          "Menyembunyikan data penjualan dari pemasok",
+          "Berbagi data penjualan dari hilir secara terbuka",
+          "Sering mengganti harga tanpa pemberitahuan"
+        ],
+        "jawab": 2,
+        "bahas": "Makin terbuka data penjualan nyata dari hilir, makin kecil kebutuhan menebak dan makin kecil ayunannya."
+      }
+    ]
   }
 }

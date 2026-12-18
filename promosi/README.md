@@ -98,6 +98,7 @@ Tips singkat:
 | L62 | Persiapan Gudang Menjelang Harbolnas: Stok, Orang, Slot, Packing, dan Kurir | 2026-12-19 | [L62-persiapan-gudang-harbolnas.md](L62-persiapan-gudang-harbolnas.md) |
 | L63 | Cut-off Time Pengiriman: Kenapa Pesanan Anda Baru Dikirim Besok? | 2026-12-20 | [L63-cut-off-time-pengiriman.md](L63-cut-off-time-pengiriman.md) |
 | L64 | Gudang Besar Pasti Efisien? Salah Kaprah yang Sering Mahal Akibatnya | 2026-12-21 | [L64-gudang-besar-efisien.md](L64-gudang-besar-efisien.md) |
+| L65 | Bullwhip Effect Adalah Efek Cambuk di Rantai Pasok: Penyebab dan Cara Mengurangi | 2026-12-22 | [L65-bullwhip-effect.md](L65-bullwhip-effect.md) |
 
 Catatan: L01 sampai L20 tayang di tanggal yang sama (2026-11-02). Jangan posting semuanya sekaligus. Jadwalkan satu artikel per hari (atau satu sampai dua per hari) dan hitung urutan H, H+1, dan seterusnya dari hari kamu mulai mempromosikan artikel itu.
 
