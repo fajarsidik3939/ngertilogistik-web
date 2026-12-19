@@ -326,8 +326,8 @@
   },
   {
    "source": "/materi/l63-cut-off-time-pengiriman",
-   "destination": "/blog",
-   "permanent": false
+   "destination": "/blog/cut-off-time-pengiriman",
+   "permanent": true
   },
   {
    "source": "/materi/l64-salah-kaprah-gudang-besar-pasti-efisien",
