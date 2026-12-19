@@ -596,6 +596,15 @@
     "artikel": "L52"
   },
   {
+    "istilah": "Kelompok umur",
+    "alias": [
+      "age bucket",
+      "aging bucket"
+    ],
+    "arti": "Rentang umur yang dipakai laporan aging untuk mengelompokkan stok, misalnya 0 sampai 30, 31 sampai 60, 61 sampai 90, dan di atas 90 hari. Rentangnya disesuaikan dengan siklus produk.",
+    "artikel": "L66"
+  },
+  {
     "istilah": "Ketahanan rantai pasok",
     "alias": [
       "supply chain resilience"
@@ -1248,6 +1257,14 @@
     "alias": [],
     "arti": "Tanda kemasan atau kiriman pernah dibuka atau diubah. Termasuk hal yang diperiksa saat penerimaan barang.",
     "artikel": "L08"
+  },
+  {
+    "istilah": "Tanggal dasar",
+    "alias": [
+      "base date"
+    ],
+    "arti": "Tanggal awal penghitungan umur stok, umumnya tanggal barang diterima di gudang. Umur stok adalah tanggal laporan dikurangi tanggal dasar.",
+    "artikel": "L66"
   },
   {
     "istilah": "Tare",

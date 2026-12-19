@@ -3963,5 +3963,66 @@
         "bahas": "Makin terbuka data penjualan nyata dari hilir, makin kecil kebutuhan menebak dan makin kecil ayunannya."
       }
     ]
+  },
+  "L66": {
+    "slug": "laporan-aging-stok",
+    "judul": "Cara Membaca Laporan Aging Stok: Dari Kelompok Umur sampai Keputusan",
+    "soal": [
+      {
+        "q": "Bagaimana umur stok dihitung dalam laporan aging?",
+        "opsi": [
+          "Tanggal laporan dikurangi tanggal dasar, umumnya tanggal terima",
+          "Tanggal terima dikurangi tanggal pesan",
+          "Jumlah barang dibagi jumlah hari",
+          "Tanggal kirim dikurangi tanggal faktur"
+        ],
+        "jawab": 0,
+        "bahas": "Umur stok adalah tanggal laporan dikurangi tanggal dasar. Tanggal dasar umumnya tanggal barang diterima di gudang."
+      },
+      {
+        "q": "Barang diterima 1 Oktober dan dilaporkan per 31 Desember. Berapa umurnya menurut contoh di artikel?",
+        "opsi": [
+          "30 hari",
+          "60 hari",
+          "90 hari",
+          "91 hari"
+        ],
+        "jawab": 3,
+        "bahas": "Dari 1 Oktober sampai 31 Desember umurnya 91 hari, sehingga masuk kelompok di atas 90 hari."
+      },
+      {
+        "q": "Apa yang dimaksud kelompok umur (age bucket)?",
+        "opsi": [
+          "Rak khusus untuk barang lama",
+          "Pengelompokan stok menurut rentang umur, seperti 0 sampai 30 hari",
+          "Daftar pemasok barang",
+          "Jenis kemasan barang"
+        ],
+        "jawab": 1,
+        "bahas": "Kelompok umur membagi stok ke rentang umur tertentu, misalnya 0 sampai 30, 31 sampai 60, 61 sampai 90, dan di atas 90 hari."
+      },
+      {
+        "q": "Kenapa laporan aging dibaca dari jumlah sekaligus nilainya?",
+        "opsi": [
+          "Karena jumlah unit tidak pernah berubah",
+          "Karena barang kecil bisa bernilai besar dan menahan modal paling banyak",
+          "Karena nilai selalu sama dengan jumlah",
+          "Karena nilai tidak penting"
+        ],
+        "jawab": 1,
+        "bahas": "Barang dengan unit sedikit tetapi nilai besar bisa menahan lebih banyak modal, sehingga layak diputuskan lebih dulu."
+      },
+      {
+        "q": "Mana yang termasuk tindakan untuk stok yang sudah tua?",
+        "opsi": [
+          "Menambah pembelian barang yang sama",
+          "Menyembunyikan barang di rak belakang",
+          "Mengatur harga atau promo dan membundel dengan barang laris",
+          "Menghapus tanggal terima dari catatan"
+        ],
+        "jawab": 2,
+        "bahas": "Pilihan yang disebut sumber antara lain mengatur harga atau promo, membundel dengan barang laris, menjual lewat kanal lain, dan meninjau ulang pembelian."
+      }
+    ]
   }
 }

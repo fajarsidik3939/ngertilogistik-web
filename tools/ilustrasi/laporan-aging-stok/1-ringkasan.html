@@ -1,0 +1,16 @@
+<style>
+.row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+.row .card{padding:18px 16px 20px}
+.ic{display:block;width:100%;height:120px;margin-bottom:12px;background:#0F1930;border-radius:12px}
+.card.fin{border-color:#FFC400;background:#1A2540}
+</style>
+<span class="k">Aging stok</span>
+<h1>Baca umur stok, lalu <em>putuskan</em></h1>
+<p class="sub">Umur = tanggal laporan dikurangi tanggal terima</p>
+<div class="row">
+ <div class="card"><svg class="ic" viewBox="0 0 200 130"><rect x="40" y="20" width="120" height="90" rx="8" fill="#E5E7EB"/><rect x="40" y="20" width="120" height="24" rx="8" fill="#FFC400"/><path d="M62 66h76M62 82h50" stroke="#9CA3AF" stroke-width="6" stroke-linecap="round"/></svg><div class="n">01</div><div class="t">Tanggal terima</div></div>
+ <div class="card"><svg class="ic" viewBox="0 0 200 130"><g fill="#9CA3AF"><rect x="30" y="70" width="30" height="40"/><rect x="72" y="55" width="30" height="55"/><rect x="114" y="40" width="30" height="70" fill="#CBD2DC"/><rect x="156" y="25" width="20" height="85" fill="#FFC400"/></g></svg><div class="n">02</div><div class="t">Kelompok umur</div></div>
+ <div class="card"><svg class="ic" viewBox="0 0 200 130"><circle cx="100" cy="65" r="42" fill="none" stroke="#9CA3AF" stroke-width="14"/><path d="M100 23a42 42 0 0 1 42 42" stroke="#FFC400" stroke-width="14" fill="none"/></svg><div class="n">03</div><div class="t">Jumlah dan nilai</div></div>
+ <div class="card fin"><svg class="ic" viewBox="0 0 200 130"><path d="M40 65h50M90 65l40-30M90 65h40M90 65l40 30" stroke="#FFC400" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="140" cy="35" r="9" fill="#E5E7EB"/><circle cx="140" cy="65" r="9" fill="#E5E7EB"/><circle cx="140" cy="95" r="9" fill="#E5E7EB"/></svg><div class="n">04</div><div class="t">Keputusan</div></div>
+</div>
+{{FOOT}}
