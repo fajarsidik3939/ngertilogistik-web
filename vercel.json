@@ -331,8 +331,8 @@
   },
   {
    "source": "/materi/l64-salah-kaprah-gudang-besar-pasti-efisien",
-   "destination": "/blog",
-   "permanent": false
+   "destination": "/blog/gudang-besar-efisien",
+   "permanent": true
   },
   {
    "source": "/materi/l65-bullwhip-effect",
