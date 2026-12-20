@@ -227,6 +227,14 @@
     "artikel": "L65"
   },
   {
+    "istilah": "Bundling",
+    "alias": [
+      "bundel"
+    ],
+    "arti": "Pengelompokan beberapa barang sebagai satu penawaran penjualan. Berbeda dengan kit yang dirakit sebelum pesanan, bundel umumnya diambil item demi item setelah pelanggan membeli.",
+    "artikel": "L67"
+  },
+  {
     "istilah": "Chargeable weight",
     "alias": [
       "berat yang ditagih"
@@ -611,6 +619,15 @@
     ],
     "arti": "Kemampuan rantai pasok untuk bertahan dan pulih dengan cepat saat terjadi gangguan, misalnya lewat pemasok alternatif, persediaan yang dihitung dari data, dan rute pengganti.",
     "artikel": "L61"
+  },
+  {
+    "istilah": "Kitting",
+    "alias": [
+      "kit",
+      "perakitan paket"
+    ],
+    "arti": "Proses menyiapkan beberapa SKU berbeda menjadi satu set yang disimpan, diambil, dikemas, dan dikirim sebagai satu unit, biasanya dengan SKU sendiri. Saat dirakit, stok komponen berkurang dan stok paket bertambah.",
+    "artikel": "L67"
   },
   {
     "istilah": "KKNI",

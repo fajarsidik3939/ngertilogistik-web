@@ -4024,5 +4024,66 @@
         "bahas": "Pilihan yang disebut sumber antara lain mengatur harga atau promo, membundel dengan barang laris, menjual lewat kanal lain, dan meninjau ulang pembelian."
       }
     ]
+  },
+  "L67": {
+    "slug": "kitting-adalah",
+    "judul": "Kitting Adalah Apa? Beda dengan Bundling dan Cara Mencatat Stoknya",
+    "soal": [
+      {
+        "q": "Apa yang dimaksud kitting?",
+        "opsi": [
+          "Menyiapkan beberapa SKU menjadi satu set yang diperlakukan sebagai satu unit",
+          "Memecah satu SKU menjadi beberapa barang kecil",
+          "Memindahkan barang antar gudang",
+          "Mengganti kemasan barang rusak"
+        ],
+        "jawab": 0,
+        "bahas": "Kitting adalah proses mengelompokkan beberapa SKU berbeda menjadi satu kit yang disimpan, diambil, dikemas, dan dikirim sebagai satu unit."
+      },
+      {
+        "q": "Apa pembeda praktis kit dan bundel menurut artikel?",
+        "opsi": [
+          "Kit selalu lebih murah",
+          "Bundel hanya untuk barang pecah belah",
+          "Kit dirakit sebelum pesanan datang, bundel diambil item demi item setelah pembelian",
+          "Kit tidak punya SKU, bundel punya"
+        ],
+        "jawab": 2,
+        "bahas": "Pembeda praktisnya ada pada waktu: kit dirakit lebih dulu, bundel diambil setelah pelanggan membeli."
+      },
+      {
+        "q": "Saat 20 paket dirakit, apa yang harus dicatat?",
+        "opsi": [
+          "Stok paket bertambah, stok komponen tetap",
+          "Stok komponen berkurang dan stok paket bertambah",
+          "Hanya stok paket yang dicatat",
+          "Tidak perlu dicatat sampai paket terjual"
+        ],
+        "jawab": 1,
+        "bahas": "Komponen keluar dan paket masuk, dicatat pada hari yang sama. Jika tidak, stok komponen di sistem tampak lebih banyak dari rak."
+      },
+      {
+        "q": "Pada contoh artikel, handuk tersisa 30 setelah perakitan. Berapa paket tambahan paling banyak yang bisa dirakit?",
+        "opsi": [
+          "80",
+          "60",
+          "30",
+          "20"
+        ],
+        "jawab": 2,
+        "bahas": "Paket dibatasi komponen yang paling sedikit. Handuk tersisa 30, sehingga paling banyak 30 paket lagi."
+      },
+      {
+        "q": "Kapan kit dirakit di muka cocok dipakai?",
+        "opsi": [
+          "Saat isi set sering berubah",
+          "Saat set dikirim dalam jumlah besar dan isinya jarang berubah",
+          "Saat komponen lebih sering dijual satuan",
+          "Saat tidak ada ruang di gudang"
+        ],
+        "jawab": 1,
+        "bahas": "Kit jadi cocok untuk set bervolume besar dengan isi yang stabil. Jika isi sering berubah, definisikan paket di sistem dan biarkan komponen terpisah."
+      }
+    ]
   }
 }
