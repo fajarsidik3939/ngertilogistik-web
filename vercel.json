@@ -336,8 +336,8 @@
   },
   {
    "source": "/materi/l65-bullwhip-effect",
-   "destination": "/blog",
-   "permanent": false
+   "destination": "/blog/bullwhip-effect",
+   "permanent": true
   },
   {
    "source": "/materi/l66-cara-membaca-laporan-aging-stok",
