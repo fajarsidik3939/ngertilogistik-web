@@ -235,6 +235,16 @@
     "artikel": "L67"
   },
   {
+    "istilah": "CBM (cubic meter)",
+    "alias": [
+      "CBM",
+      "meter kubik",
+      "cubic meter"
+    ],
+    "arti": "Satuan volume berupa kubus 1 x 1 x 1 meter. Dalam pengiriman, CBM menyatakan ruang yang ditempati kargo dan dihitung dari panjang x lebar x tinggi kemasan luar dalam meter.",
+    "artikel": "L68"
+  },
+  {
     "istilah": "Chargeable weight",
     "alias": [
       "berat yang ditagih"
@@ -1354,6 +1364,15 @@
     ],
     "arti": "Seberapa baik ruang gudang dipakai untuk menyimpan barang. Pemakaian ruang yang tinggi belum tentu cepat, karena penempatan yang terlalu rapat atau acak bisa menambah jarak jalan petugas.",
     "artikel": "L64"
+  },
+  {
+    "istilah": "W/M (weight or measurement)",
+    "alias": [
+      "W/M",
+      "weight measurement"
+    ],
+    "arti": "Dasar penagihan kiriman gabungan laut: biaya dihitung dari berat atau volume (CBM), mana yang lebih besar. Aturan konversi dan pembulatan ditentukan penyedia jasa.",
+    "artikel": "L68"
   },
   {
     "istilah": "Waktu proses",

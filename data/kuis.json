@@ -4085,5 +4085,66 @@
         "bahas": "Kit jadi cocok untuk set bervolume besar dengan isi yang stabil. Jika isi sering berubah, definisikan paket di sistem dan biarkan komponen terpisah."
       }
     ]
+  },
+  "L68": {
+    "slug": "cbm-adalah",
+    "judul": "CBM Adalah Meter Kubik: Cara Menghitung dan Pengaruhnya ke Tarif Kirim Laut",
+    "soal": [
+      {
+        "q": "CBM adalah singkatan dari apa?",
+        "opsi": [
+          "Cargo bulk measure",
+          "Cubic meter, atau meter kubik",
+          "Container box mass",
+          "Carton base metric"
+        ],
+        "jawab": 1,
+        "bahas": "CBM adalah singkatan dari cubic meter. Satu CBM adalah ruang berbentuk kubus dengan sisi 1 x 1 x 1 meter."
+      },
+      {
+        "q": "Karton berukuran 50 x 40 x 40 cm. Berapa CBM satu karton?",
+        "opsi": [
+          "0,8 CBM",
+          "0,008 CBM",
+          "0,08 CBM",
+          "8 CBM"
+        ],
+        "jawab": 2,
+        "bahas": "0,5 x 0,4 x 0,4 = 0,08 CBM. Dengan cara sentimeter: 50 x 40 x 40 = 80.000, dibagi 1.000.000 = 0,08."
+      },
+      {
+        "q": "Jika ada 100 karton yang sama dengan 0,08 CBM per karton, berapa total CBM?",
+        "opsi": [
+          "8 CBM",
+          "80 CBM",
+          "0,8 CBM",
+          "100,08 CBM"
+        ],
+        "jawab": 0,
+        "bahas": "Hitung satu karton lalu kalikan jumlahnya: 100 x 0,08 = 8 CBM."
+      },
+      {
+        "q": "Ukuran mana yang dipakai untuk menghitung CBM?",
+        "opsi": [
+          "Ukuran produk tanpa kemasan",
+          "Ukuran kemasan luar yang benar-benar dikirim, termasuk palet bila ada",
+          "Ukuran rata-rata semua barang di gudang",
+          "Ukuran kontainer"
+        ],
+        "jawab": 1,
+        "bahas": "Pakai kemasan luar yang dikirim. Ukuran produk saja membuat hitungan lebih kecil daripada ruang yang sebenarnya dipakai."
+      },
+      {
+        "q": "Pada kiriman gabungan (LCL), tarif biasanya mengikuti apa?",
+        "opsi": [
+          "Selalu berat saja",
+          "Selalu volume saja",
+          "Yang lebih besar antara volume dan berat",
+          "Jumlah karton saja"
+        ],
+        "jawab": 2,
+        "bahas": "Sumber yang dibaca menyebut LCL biasanya ditagih per CBM atau per berat, mana yang lebih besar. Aturan pastinya ada pada penyedia jasa."
+      }
+    ]
   }
 }
