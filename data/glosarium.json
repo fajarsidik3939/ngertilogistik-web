@@ -245,6 +245,15 @@
     "artikel": "L68"
   },
   {
+    "istilah": "CFS (Container Freight Station)",
+    "alias": [
+      "CFS",
+      "gudang konsolidasi"
+    ],
+    "arti": "Gudang tempat kargo LCL digabung ke dalam kontainer di asal dan dipisah kembali di tujuan.",
+    "artikel": "L69"
+  },
+  {
     "istilah": "Chargeable weight",
     "alias": [
       "berat yang ditagih"
@@ -404,6 +413,15 @@
     ],
     "arti": "Kelompok barang yang cepat keluar-masuk gudang. Barang seperti ini cocok ditaruh dekat area pengambilan dan setinggi jangkauan tangan.",
     "artikel": "L11"
+  },
+  {
+    "istilah": "FCL (full container load)",
+    "alias": [
+      "FCL",
+      "kontainer penuh"
+    ],
+    "arti": "Pengiriman laut di mana satu pengirim memakai seluruh kontainer dengan tarif tetap per kontainer. Kontainer dimuat sekali dan tersegel sampai tujuan, sehingga penanganannya lebih sedikit.",
+    "artikel": "L69"
   },
   {
     "istilah": "FEFO",
@@ -733,6 +751,15 @@
     ],
     "arti": "Kegiatan tambahan di gudang atau pusat distribusi di luar penyimpanan, misalnya pelabelan, pengemasan, cross-docking, dan pengolahan barang retur.",
     "artikel": "L25"
+  },
+  {
+    "istilah": "LCL (less than container load)",
+    "alias": [
+      "LCL",
+      "kontainer gabungan"
+    ],
+    "arti": "Pengiriman laut di mana kargo Anda berbagi kontainer dengan pengirim lain. Biasanya ditagih per CBM atau berat, mana yang lebih besar, dan melewati proses penggabungan dan pemisahan di CFS.",
+    "artikel": "L69"
   },
   {
     "istilah": "Lead time",

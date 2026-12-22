@@ -4146,5 +4146,66 @@
         "bahas": "Sumber yang dibaca menyebut LCL biasanya ditagih per CBM atau per berat, mana yang lebih besar. Aturan pastinya ada pada penyedia jasa."
       }
     ]
+  },
+  "L69": {
+    "slug": "fcl-vs-lcl",
+    "judul": "FCL vs LCL: Beda Kontainer Penuh dan Kontainer Gabungan, Mana yang Cocok?",
+    "soal": [
+      {
+        "q": "Apa arti FCL?",
+        "opsi": [
+          "Full container load: satu pengirim memakai seluruh kontainer",
+          "Fast cargo line: jalur kargo cepat",
+          "Freight cost list: daftar biaya kirim",
+          "Full carton label: label karton penuh"
+        ],
+        "jawab": 0,
+        "bahas": "FCL adalah full container load. Satu pengirim memesan seluruh kontainer, dengan tarif tetap per kontainer."
+      },
+      {
+        "q": "Di mana kargo LCL digabung dan dipisah?",
+        "opsi": [
+          "Di atas kapal saat berlayar",
+          "Di Container Freight Station (CFS)",
+          "Di kantor pajak",
+          "Di truk kurir terakhir"
+        ],
+        "jawab": 1,
+        "bahas": "Kargo LCL digabung di CFS asal dan dipisah lagi di CFS tujuan. Prosesnya disebut konsolidasi dan dekonsolidasi."
+      },
+      {
+        "q": "Bagaimana LCL biasanya ditagih?",
+        "opsi": [
+          "Tarif tetap per kontainer",
+          "Per jumlah karton saja",
+          "Per CBM atau per ton berat, mana yang lebih besar",
+          "Per jarak tempuh kapal saja"
+        ],
+        "jawab": 2,
+        "bahas": "LCL biasanya ditagih berdasarkan W/M: CBM atau ton berat, mana yang lebih besar."
+      },
+      {
+        "q": "Dengan tarif contoh LCL Rp1.000.000 per CBM dan FCL Rp14.000.000 per kontainer, kiriman 16 CBM lebih murah dengan...",
+        "opsi": [
+          "LCL, Rp16.000.000",
+          "LCL, Rp14.000.000",
+          "FCL, Rp16.000.000",
+          "FCL, Rp14.000.000"
+        ],
+        "jawab": 3,
+        "bahas": "LCL 16 CBM = Rp16.000.000, sedangkan FCL tetap Rp14.000.000. Titik impas contoh ini ada di 14 CBM."
+      },
+      {
+        "q": "Kenapa LCL cenderung lebih berisiko rusak dibanding FCL?",
+        "opsi": [
+          "Karena kontainernya lebih kecil",
+          "Karena barang ditangani lebih banyak kali",
+          "Karena kapalnya berbeda",
+          "Karena tidak boleh memakai kardus"
+        ],
+        "jawab": 1,
+        "bahas": "Menurut sumber, kargo LCL ditangani minimal empat kali, sedangkan FCL dimuat sekali dan dibongkar sekali."
+      }
+    ]
   }
 }

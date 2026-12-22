@@ -102,6 +102,7 @@ Tips singkat:
 | L66 | Cara Membaca Laporan Aging Stok: Dari Kelompok Umur sampai Keputusan | 2026-12-23 | [L66-laporan-aging-stok.md](L66-laporan-aging-stok.md) |
 | L67 | Kitting Adalah Apa? Beda dengan Bundling dan Cara Mencatat Stoknya | 2026-12-24 | [L67-kitting-adalah.md](L67-kitting-adalah.md) |
 | L68 | CBM Adalah Meter Kubik: Cara Menghitung dan Pengaruhnya ke Tarif Kirim Laut | 2026-12-25 | [L68-cbm-adalah.md](L68-cbm-adalah.md) |
+| L69 | FCL vs LCL: Beda Kontainer Penuh dan Kontainer Gabungan, Mana yang Cocok? | 2026-12-26 | [L69-fcl-vs-lcl.md](L69-fcl-vs-lcl.md) |
 
 Catatan: L01 sampai L20 tayang di tanggal yang sama (2026-11-02). Jangan posting semuanya sekaligus. Jadwalkan satu artikel per hari (atau satu sampai dua per hari) dan hitung urutan H, H+1, dan seterusnya dari hari kamu mulai mempromosikan artikel itu.
 
