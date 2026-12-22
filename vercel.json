@@ -341,8 +341,8 @@
   },
   {
    "source": "/materi/l66-cara-membaca-laporan-aging-stok",
-   "destination": "/blog",
-   "permanent": false
+   "destination": "/blog/laporan-aging-stok",
+   "permanent": true
   },
   {
    "source": "/materi/l67-kitting-bundling",
