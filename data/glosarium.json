@@ -393,6 +393,15 @@
     "artikel": "L58"
   },
   {
+    "istilah": "Euro pallet",
+    "alias": [
+      "pallet 120 x 80",
+      "palet eropa"
+    ],
+    "arti": "Pallet berukuran 120 x 80 cm yang umum dipakai di Eropa.",
+    "artikel": "L70"
+  },
+  {
     "istilah": "EXW",
     "alias": [
       "Ex Works"
@@ -908,6 +917,15 @@
     "artikel": "L07"
   },
   {
+    "istilah": "Overhang (pallet)",
+    "alias": [
+      "overhang",
+      "karton menjorok"
+    ],
+    "arti": "Kondisi karton menjorok melewati tepi pallet. Sebaiknya dihindari karena dapat mengurangi kekuatan karton dan ruang kontainer yang terpakai.",
+    "artikel": "L70"
+  },
+  {
     "istilah": "Overstock",
     "alias": [
       "stok berlebih",
@@ -936,6 +954,16 @@
     "alias": [],
     "arti": "Rangka atau peti kayu yang dipasang di luar kemasan utama untuk menahan benturan dan tekanan tumpukan selama pengiriman. Tidak wajib untuk semua kiriman, dan menambah biaya serta berat dan ukuran yang ikut dihitung ongkir.",
     "artikel": "L24"
+  },
+  {
+    "istilah": "Palletizing",
+    "alias": [
+      "palletizing",
+      "menyusun di pallet",
+      "palletisasi"
+    ],
+    "arti": "Kegiatan menyusun karton atau barang di atas pallet dengan pola tertentu, lalu mengunci tumpukan dengan stretch wrap atau banding agar stabil saat diangkat dan diangkut.",
+    "artikel": "L70"
   },
   {
     "istilah": "Peak season",

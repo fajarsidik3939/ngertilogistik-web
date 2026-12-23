@@ -4207,5 +4207,66 @@
         "bahas": "Menurut sumber, kargo LCL ditangani minimal empat kali, sedangkan FCL dimuat sekali dan dibongkar sekali."
       }
     ]
+  },
+  "L70": {
+    "slug": "ukuran-pallet-standar",
+    "judul": "Ukuran Pallet Standar dan Cara Menumpuk Barang di Pallet agar Stabil",
+    "soal": [
+      {
+        "q": "Apakah ada satu ukuran pallet tunggal yang dipakai di seluruh dunia?",
+        "opsi": [
+          "Ya, hanya 120 x 80 cm",
+          "Tidak, ada beberapa ukuran umum seperti 120 x 80, 120 x 100, dan 110 x 110 cm",
+          "Ya, hanya 122 x 102 cm",
+          "Tidak ada ukuran umum sama sekali"
+        ],
+        "jawab": 1,
+        "bahas": "Tidak ada satu ukuran tunggal. Ukuran yang umum dijumpai antara lain 120 x 80 cm (Euro pallet), 120 x 100 cm, 110 x 110 cm, dan 122 x 102 cm."
+      },
+      {
+        "q": "Pola tumpuk mana yang memberi kekuatan vertikal terbaik untuk karton seragam?",
+        "opsi": [
+          "Piramida",
+          "Acak",
+          "Kolom",
+          "Miring"
+        ],
+        "jawab": 2,
+        "bahas": "Pola kolom menyusun karton tepat di atas karton di bawahnya sehingga memberi kekuatan vertikal terbaik. Piramida tidak dianjurkan."
+      },
+      {
+        "q": "Apa risiko karton yang menjorok melewati tepi pallet (overhang)?",
+        "opsi": [
+          "Tidak ada risiko",
+          "Kekuatan karton bisa berkurang dan ruang kontainer terpakai lebih banyak",
+          "Pallet jadi lebih ringan",
+          "Label jadi lebih mudah dibaca"
+        ],
+        "jawab": 1,
+        "bahas": "Overhang dapat mengurangi kekuatan tekan karton dan mengurangi ruang kontainer yang terpakai. Karton sebaiknya tetap di dalam tepi pallet."
+      },
+      {
+        "q": "Pada contoh fiktif pallet 120 x 100 cm dengan karton 40 x 30 x 25 cm, berapa karton per lapisan dengan pola kolom?",
+        "opsi": [
+          "6",
+          "12",
+          "8",
+          "9"
+        ],
+        "jawab": 3,
+        "bahas": "Memanjang 3 karton (3 x 40 = 120 cm) dan melebar 3 karton (3 x 30 = 90 cm), jadi 9 karton per lapisan."
+      },
+      {
+        "q": "Apa fungsi stretch wrap atau banding pada tumpukan pallet?",
+        "opsi": [
+          "Menambah tinggi pallet",
+          "Mengunci tumpukan supaya tidak bergeser",
+          "Menghitung berat muatan",
+          "Mengganti label karton"
+        ],
+        "jawab": 1,
+        "bahas": "Stretch wrap atau banding mengunci tumpukan supaya karton tidak bergeser saat diangkat dan diangkut."
+      }
+    ]
   }
 }
