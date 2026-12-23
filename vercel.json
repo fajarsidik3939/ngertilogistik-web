@@ -346,8 +346,8 @@
   },
   {
    "source": "/materi/l67-kitting-bundling",
-   "destination": "/blog",
-   "permanent": false
+   "destination": "/blog/kitting-adalah",
+   "permanent": true
   },
   {
    "source": "/materi/l68-volumetrik-laut-cbm",
