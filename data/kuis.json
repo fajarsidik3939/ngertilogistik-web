@@ -4268,5 +4268,66 @@
         "bahas": "Stretch wrap atau banding mengunci tumpukan supaya karton tidak bergeser saat diangkat dan diangkut."
       }
     ]
+  },
+  "L71": {
+    "slug": "stok-nol",
+    "judul": "Stok Nol Berarti Gagal? Kapan Stok Kosong Wajar dan Kapan Jadi Masalah",
+    "soal": [
+      {
+        "q": "Apakah stok nol selalu berarti manajemen stok gagal?",
+        "opsi": [
+          "Ya, selalu",
+          "Tidak, tergantung apakah kosongnya disengaja dan apa dampaknya",
+          "Ya, kecuali barang musiman",
+          "Tidak, stok nol tidak pernah jadi masalah"
+        ],
+        "jawab": 1,
+        "bahas": "Stok nol bisa wajar bila disengaja, misalnya barang jarang laku atau barang musiman di akhir musim. Ia jadi masalah bila barangnya laku dan tanpa rencana isi ulang."
+      },
+      {
+        "q": "Dalam kondisi mana stok nol menjadi masalah?",
+        "opsi": [
+          "Barang jarang dicari dan sengaja tidak distok",
+          "Barang musiman di akhir musim",
+          "Barang laku, sering dicari, dan tidak ada rencana isi ulang",
+          "Barang yang memang dipesan saat ada permintaan"
+        ],
+        "jawab": 2,
+        "bahas": "Stok nol jadi masalah bila tiga hal terjadi bersamaan: barang laku, sering dicari, dan tanpa rencana isi ulang."
+      },
+      {
+        "q": "Manakah rumus stockout rate per pesanan?",
+        "opsi": [
+          "Pesanan tidak terpenuhi dibagi total pesanan, dikali 100%",
+          "Total pesanan dibagi stok, dikali 100%",
+          "Jumlah hari kosong dibagi 30",
+          "Stok akhir dibagi stok awal"
+        ],
+        "jawab": 0,
+        "bahas": "Stockout rate per pesanan dihitung dari jumlah pesanan yang tidak terpenuhi dibagi total pesanan, dikali 100%."
+      },
+      {
+        "q": "Apa yang perlu dibandingkan dengan kerugian akibat stok kosong saat menentukan jumlah stok?",
+        "opsi": [
+          "Warna kemasan barang",
+          "Biaya menyimpan stok berlebih",
+          "Jumlah karyawan gudang",
+          "Jam buka toko"
+        ],
+        "jawab": 1,
+        "bahas": "Menyimpan stok berlebih punya biaya sendiri, termasuk risiko overstock dan dead stock, sehingga perlu dibandingkan dengan kerugian stok kosong."
+      },
+      {
+        "q": "Pada contoh fiktif, mengapa barang Y cukup dijaga dengan stok minimal?",
+        "opsi": [
+          "Karena barang Y paling mahal",
+          "Karena margin yang hilang saat kosong kecil, sedangkan menyimpan stok ekstra memakan biaya",
+          "Karena barang Y tidak pernah laku",
+          "Karena stok nol selalu wajar"
+        ],
+        "jawab": 1,
+        "bahas": "Barang Y laku 1 unit per hari, sehingga margin yang hilang saat kosong 4 hari hanya Rp40.000, sementara biaya simpan stok ekstra Rp100.000 per bulan."
+      }
+    ]
   }
 }

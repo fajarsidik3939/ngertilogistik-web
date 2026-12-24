@@ -1287,6 +1287,25 @@
     "artikel": "L23"
   },
   {
+    "istilah": "Stockout",
+    "alias": [
+      "stok kosong",
+      "stok nol",
+      "out of stock"
+    ],
+    "arti": "Kondisi ketika pesanan pelanggan melebihi stok yang ada. Bisa disengaja, tetapi jadi masalah bila terjadi pada barang laku tanpa rencana isi ulang.",
+    "artikel": "L71"
+  },
+  {
+    "istilah": "Stockout rate",
+    "alias": [
+      "OOS rate",
+      "out of stock rate"
+    ],
+    "arti": "Ukuran seberapa sering stok kosong. Bisa dihitung per pesanan (pesanan tidak terpenuhi dibagi total pesanan) atau per SKU (SKU kosong dibagi total SKU aktif), lalu dikali 100%.",
+    "artikel": "L71"
+  },
+  {
     "istilah": "Stok mati",
     "alias": [
       "barang lambat laku"
