@@ -351,8 +351,8 @@
   },
   {
    "source": "/materi/l68-volumetrik-laut-cbm",
-   "destination": "/blog",
-   "permanent": false
+   "destination": "/blog/cbm-adalah",
+   "permanent": true
   },
   {
    "source": "/materi/l69-fcl-vs-lcl",
