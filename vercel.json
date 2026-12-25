@@ -356,8 +356,8 @@
   },
   {
    "source": "/materi/l69-fcl-vs-lcl",
-   "destination": "/blog",
-   "permanent": false
+   "destination": "/blog/fcl-vs-lcl",
+   "permanent": true
   },
   {
    "source": "/materi/l70-pallet-standar-cara-menumpuk",
