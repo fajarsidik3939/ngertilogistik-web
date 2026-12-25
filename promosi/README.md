@@ -105,6 +105,7 @@ Tips singkat:
 | L69 | FCL vs LCL: Beda Kontainer Penuh dan Kontainer Gabungan, Mana yang Cocok? | 2026-12-26 | [L69-fcl-vs-lcl.md](L69-fcl-vs-lcl.md) |
 | L70 | Ukuran Pallet Standar dan Cara Menumpuk Barang di Pallet agar Stabil | 2026-12-27 | [L70-ukuran-pallet-standar.md](L70-ukuran-pallet-standar.md) |
 | L71 | Stok Nol Berarti Gagal? Kapan Stok Kosong Wajar dan Kapan Jadi Masalah | 2026-12-28 | [L71-stok-nol.md](L71-stok-nol.md) |
+| L72 | Pengiriman Barang Pecah Belah: Cara Packing Berlapis agar Tidak Pecah di Jalan | 2026-12-29 | [L72-kirim-barang-pecah-belah.md](L72-kirim-barang-pecah-belah.md) |
 
 Catatan: L01 sampai L20 tayang di tanggal yang sama (2026-11-02). Jangan posting semuanya sekaligus. Jadwalkan satu artikel per hari (atau satu sampai dua per hari) dan hitung urutan H, H+1, dan seterusnya dari hari kamu mulai mempromosikan artikel itu.
 

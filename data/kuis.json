@@ -4329,5 +4329,66 @@
         "bahas": "Barang Y laku 1 unit per hari, sehingga margin yang hilang saat kosong 4 hari hanya Rp40.000, sementara biaya simpan stok ekstra Rp100.000 per bulan."
       }
     ]
+  },
+  "L72": {
+    "slug": "kirim-barang-pecah-belah",
+    "judul": "Pengiriman Barang Pecah Belah: Cara Packing Berlapis agar Tidak Pecah di Jalan",
+    "soal": [
+      {
+        "q": "Apa perlindungan utama untuk barang pecah belah selama pengiriman?",
+        "opsi": [
+          "Stiker fragile di satu sisi",
+          "Kemasan yang kuat dan berbantalan",
+          "Memilih kurir tercepat",
+          "Menulis pesan di resi"
+        ],
+        "jawab": 1,
+        "bahas": "Stiker fragile saja tidak cukup. Perlindungan utama datang dari kemasan yang menyerap benturan: dibungkus sendiri, tanpa celah, dan berbantalan di semua sisi."
+      },
+      {
+        "q": "Apa yang sebaiknya dilakukan bila satu kardus berisi beberapa barang pecah belah?",
+        "opsi": [
+          "Membiarkan barang saling bersentuhan agar rapat",
+          "Membungkus setiap barang sendiri dan memberi sekat",
+          "Hanya membungkus barang paling atas",
+          "Menumpuk semua barang tanpa bungkus lalu dilakban"
+        ],
+        "jawab": 1,
+        "bahas": "Setiap barang dibungkus terpisah supaya tidak saling membentur. Sekat dan bahan pengisi menjaga barang tetap diam di dalam kardus."
+      },
+      {
+        "q": "Pada metode kotak dalam kotak, berapa patokan kotak luar dibanding kotak dalam menurut panduan kemasan yang dirujuk artikel?",
+        "opsi": [
+          "Sama besar",
+          "Sekitar 1 inci lebih besar",
+          "Sekitar 6 inci (15 cm) lebih besar",
+          "Dua kali lipat lebih besar"
+        ],
+        "jawab": 2,
+        "bahas": "Kotak luar sekitar 6 inci (15 cm) lebih besar di kedalaman, lebar, dan panjang, dengan bantalan sekitar 3 inci (7,6 cm) di sekeliling kotak dalam."
+      },
+      {
+        "q": "Barang seperti apa yang paling cocok memakai kotak dalam kotak?",
+        "opsi": [
+          "Barang ringan dan tidak mudah rusak",
+          "Barang sangat rapuh atau bernilai tinggi",
+          "Barang yang sudah berasuransi",
+          "Barang yang dikirim dekat"
+        ],
+        "jawab": 1,
+        "bahas": "Kotak dalam kotak dianjurkan untuk barang yang sangat rapuh atau bernilai tinggi, karena ruang bantalan di antara dua kotak menyerap benturan."
+      },
+      {
+        "q": "Apa yang sebaiknya dilakukan penerima saat paket pecah belah tiba?",
+        "opsi": [
+          "Tanda tangan dulu, periksa belakangan",
+          "Periksa kondisi barang sebelum tanda tangan, lalu lapor bila rusak",
+          "Membuang kemasan agar rapi",
+          "Menunggu seminggu sebelum membuka"
+        ],
+        "jawab": 1,
+        "bahas": "Kerusakan paling mudah diurus bila ketahuan saat penerimaan. Periksa dulu, lalu segera laporkan ke penyedia layanan dan siapkan foto sebagai bukti."
+      }
+    ]
   }
 }

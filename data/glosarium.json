@@ -362,6 +362,16 @@
     "artikel": "L15"
   },
   {
+    "istilah": "Double box",
+    "alias": [
+      "kotak dalam kotak",
+      "double boxing",
+      "dobel kardus"
+    ],
+    "arti": "Cara mengemas dengan memasukkan kotak dalam yang berisi barang ke kotak luar yang lebih besar, dengan bantalan di antara keduanya. Dianjurkan untuk barang sangat rapuh atau bernilai tinggi.",
+    "artikel": "L72"
+  },
+  {
     "istilah": "Dropship",
     "alias": [
       "dropshipping"
@@ -716,6 +726,15 @@
     "alias": [],
     "arti": "Bagian logistik di transportasi dan pengantaran barang ke penerima. Kurir adalah ujung yang paling terlihat, sedangkan pekerjaan logistik lain terjadi sebelumnya.",
     "artikel": "L05"
+  },
+  {
+    "istilah": "Label fragile",
+    "alias": [
+      "stiker fragile",
+      "tanda mudah pecah"
+    ],
+    "arti": "Stiker pada paket yang menandakan isinya mudah pecah agar petugas lebih berhati-hati. Label membantu mengingatkan, tetapi tidak menggantikan kemasan yang kuat.",
+    "artikel": "L72"
   },
   {
     "istilah": "Label karton",
